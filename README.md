@@ -17,7 +17,7 @@ the update button asks GitHub for the newest release, and another button can fet
 | | Speed shown | Where from |
 |---|---|---|
 | USB 1.1 to USB 3.2 Gen 2x2 | the live link: lane speed and lane count | Windows' USB hub driver, the device's own descriptors |
-| USB Ethernet adapters | the live network link, 100 Mbps to 10 Gbps, beside the USB one; the chip inside | Windows, the USB ID |
+| Network adapters over USB and Thunderbolt | the live network link, beside the cable's own; the chip inside | Windows, the USB or PCI ID |
 | Thunderbolt 1 to 5, USB4 | the most both ends can do ("up to"); Windows has no documented way to read the live rate | controller and bridge chips, Windows 11's USB4 devices |
 | DisplayPort, also over USB-C | the live link with NVIDIA and Intel graphics; otherwise the least that carries the picture | NVAPI, Intel's control library, Windows |
 | HDMI | the live link where the monitor's status registers can be read (NVIDIA); otherwise worked out from the picture | SCDC, EDID, Windows |
@@ -55,6 +55,7 @@ Battery codes: the table in [mac-performance-monitor](https://github.com/Zesty0w
 possible against Macs that name their battery's maker. Screen codes: [iDescriptor](https://github.com/iDescriptor/iDescriptor/pull/161)
 and owners' reports on MacRumors and Chinese repair sites.
 Model names of older devices: [Expo](https://github.com/expo/expo) (MIT).
+Network chips: the [PCI ID database](https://pci-ids.ucw.cz/) (3-clause BSD).
 Their licences are in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 Not affiliated with or endorsed by Apple, Intel or NVIDIA.

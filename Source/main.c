@@ -45,6 +45,7 @@
 #define max(a, b) ((a) > (b) ? (a) : (b))
 #endif
 #include "model.c"
+#include "chipset.c"
 #include "net.c"
 #include "usb.c"
 #include "tbt.c"

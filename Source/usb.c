@@ -443,7 +443,7 @@ static void scanUsb(Scan* out) {
                     DEVINST nd = netNode(dev);
                     BOOL wired = FALSE;
                     double net = nd ? netGbps(nd, &wired) : 0;
-                    if (nc || (wired && it->glyph == 0xE839 && vid != 0x05AC)) netRows(it, nc, net, g);
+                    if (nc || (wired && it->glyph == 0xE839 && vid != 0x05AC)) netRows(it, nc, net, g, nd && windowsDriver(nd));
                 }
                 for (int i = 0; i < caps.altModes; i++) {
                     const wchar_t* w = caps.alt[i].svid == 0xFF01 ? L"DisplayPort" : caps.alt[i].svid == 0x8087 ? L"Thunderbolt" : NULL;

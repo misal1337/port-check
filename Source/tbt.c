@@ -65,6 +65,17 @@ static void liveLinks(DEVINST d, const wchar_t* name, Item* it) {
     wchar_t t[48];
     int gen = devU32(d, &PK_LinkSpeed, 0), width = devU32(d, &PK_LinkWidth, 0);
     double p = pcieGbps(gen, width), n = netGbps(d, NULL);
+    if (n) {                                           // which network chip
+        wchar_t id[300], chip[128], nice[128];
+        devId(d, id, 300);
+        chipsetText(id, name, chip, 128);
+        double most = chipSpeed(chip, nice, 128);
+        if (chip[0]) {
+            kv(it, L"Network chip", L"%ls", chip);
+            if (!it->name[0]) copyStr(it->name, nice, 128);
+        }
+        slowNet(it, n, most, windowsDriver(d));
+    }
     if (n > 0) {
         gbpsText(n, t, 48);
         kv(it, L"Network link", L"%ls", t);
@@ -88,6 +99,7 @@ static void tbContents(DEVINST d, Item* it, wchar_t* out, int cch, int depth) {
             size_t n = wcslen(out);
             if (nm[0] && !wcsstr(out, nm)) _snwprintf(out + n, cch - 1 - n, L"%ls%ls", n ? L", " : L"", nm);
             out[cch - 1] = 0;
+            it->port++;                             // how many there are
             liveLinks(c, nm, it);
         }
         if (bridge && !(depth && tbChip(c))) tbContents(c, it, out, cch, depth + 1);   // a chip below a downstream port is the next device
@@ -119,7 +131,8 @@ static void tbDevice(Scan* out, DEVINST d, const TbChip* t, int hostGen, TbSum* 
     memset(&links, 0, sizeof links);
     wchar_t cont[200] = L"";
     tbContents(d, &links, cont, 200, 0);
-    copyStr(it->name, cont[0] ? cont : L"Thunderbolt device", 128);
+    copyStr(it->name, links.port == 1 && links.name[0] ? links.name : cont[0] ? cont : L"Thunderbolt device", 128);
+    if (links.health) finding(it, links.health, L"%ls", links.verdict);
     it->gbps = g_tbGbps[gen];
     _snwprintf(it->speed, 47, L"up to %.0f Gbps", it->gbps);
     _snwprintf(it->sub, 255, L"Thunderbolt %d device · %ls chip", t->gen, t->chip);

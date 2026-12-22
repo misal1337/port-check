@@ -61,12 +61,30 @@ int wmain(void) {
         { 0x0bda, 0x815a, 10, 20, H_OK, L"Realtek RTL8159 10G Ethernet", L"Network at 10 Gbps · USB" }, { 0x0bda, 0x815a, -1, 20, H_OK, L"Realtek RTL8159 10G Ethernet", L"No network link · USB" },
         { 0x0bda, 0x815a, 10, 5, H_NOTE, L"Realtek RTL8159 10G Ethernet", L"Network at 10 Gbps · USB" }, { 0x0bda, 0x8153, .1, 5, H_NOTE, L"Realtek RTL8153 Gigabit Ethernet", L"Network at 100 Mbps · USB" },
         { 0x0bda, 0x8152, .1, .48, H_OK, L"Realtek RTL8152 100M Ethernet", L"Network at 100 Mbps · USB" }, { 0x0bda, 0x8157, 2.5, 5, H_OK, L"Realtek RTL8157 5G Ethernet", L"Network at 2.5 Gbps · USB" },
+        { 0x0e8d, 0x7961, 1.2, 5, H_OK, L"MediaTek MT7921 Wi-Fi 6", L"Wi-Fi at 1.2 Gbps · USB" }, { 0x0a5c, 0xbd27, -1, .48, H_OK, L"Broadcom BCM43569 Wi-Fi 5", L"Wi-Fi not connected · USB" },
         { 0x050d, 0x0128, 1, 5, H_OK, L"LAN", L"Network at 1 Gbps · USB" }, { 0x0bda, 0x8156, 0, 5, H_OK, L"Realtek RTL8156 2.5G Ethernet", L"USB" }, { 1, 2, .1, 5, H_OK, L"LAN", L"Network at 100 Mbps · USB" },
     };
     for (int i = 0; i < (int)(sizeof nt / sizeof *nt); i++) {
         Item m = { 0 }; wcscpy(m.name, L"LAN"); wcscpy(m.sub, L"USB");
-        netRows(&m, netChip(nt[i].vid, nt[i].pid, 0x100), nt[i].net, nt[i].usb);
+        netRows(&m, netChip(nt[i].vid, nt[i].pid, 0x100), nt[i].net, nt[i].usb, FALSE);
         OK(m.health == nt[i].health && !wcscmp(m.name, nt[i].name) && !wcscmp(m.sub, nt[i].sub));
+    }
+    static const struct { const wchar_t *id, *desc, *name; double gbps; } pc[] = {       // cards in Thunderbolt boxes
+        { L"PCI\\VEN_1D6A&DEV_04C0", L"Marvell AQtion 10Gbit Network Adapter", L"Marvell AQtion AQC113 10G Ethernet", 10 },
+        { L"PCI\\VEN_1D6A&DEV_94C0", L"x", L"Marvell AQtion AQC113CS 10G Ethernet", 10 }, { L"PCI\\VEN_8086&DEV_125C", L"x", L"Intel I226-V 2.5G Ethernet", 2.5 },
+        { L"PCI\\VEN_8086&DEV_1563", L"x", L"Intel X550 10G Ethernet", 10 }, { L"PCI\\VEN_8086&DEV_1583", L"x", L"Intel XL710 (40G QSFP+)", 0 },
+        { L"PCI\\VEN_14E4&DEV_1682", L"x", L"Broadcom NetXtreme BCM57762 Gigabit Ethernet", 1 }, { L"PCI\\VEN_14C3&DEV_7925", L"x", L"MediaTek MT7925 (Wi-Fi 7)", 0 },
+        { L"PCI\\VEN_1D6A&DEV_12C0", L"x", L"Marvell AQtion AQC115C 2.5G Ethernet", 2.5 },
+        { L"PCI\\VEN_14E4&DEV_168E", L"x", L"Broadcom NetXtreme II BCM57810 10G Ethernet", 10 }, { L"PCI\\VEN_14E4&DEV_16A2", L"x", L"Broadcom BCM57840 NetXtreme II 20G Ethernet", 20 },
+        { L"PCI\\VEN_11AB&DEV_4346", L"x", L"Marvell 88E8061 IPMI Gigabit Ethernet", 1 }, { L"PCI\\VEN_14C3&DEV_7603", L"x", L"MediaTek MT7603E (Wi-Fi 4)", 0 },
+        { L"PCI\\VEN_8086&DEV_15AC", L"x", L"Intel X552 SFP+ 10G Ethernet", 10 },
+        { L"PCI\\VEN_10EC&DEV_8126", L"x", L"Realtek RTL8126 5G Ethernet", 5 }, { L"PCI\\VEN_8086&DEV_272B", L"Killer (BE200NGW)", L"Intel BE200NGW (Wi-Fi 7)", 0 },
+    };
+    for (int i = 0; i < (int)(sizeof pc / sizeof *pc); i++) {
+        wchar_t chip[128], nice[128];
+        chipsetText(pc[i].id, pc[i].desc, chip, 128);
+        double g = chipSpeed(chip, nice, 128);
+        if (wcscmp(nice, pc[i].name) || g != pc[i].gbps) { bad++; printf("chip: %ls (%g), wanted %ls\n", nice, g, pc[i].name); }
     }
     // model names
     OK(!wcscmp(modelName(L"iPhone10,3"), L"iPhone X") && !modelName(L"iPhone99,9")[0]);

@@ -1,0 +1,1195 @@
+# Network chips from pci.ids 2026.11.12 (https://pci-ids.ucw.cz/), 3-clause BSD licence, (c) Martin Mares and Albert Pool
+v10ec	Realtek Semiconductor Co., Ltd.
+10ec0139	RTL-8139/8139C/8139C+ Ethernet Controller
+10ec2502	Killer E2500B GbE Controller
+10ec2600	Killer E2600 GbE Controller
+10ec3000	Killer E3000 2.5GbE Controller
+10ec4321	RTL8852BE 802.11ax PCIe Wireless Network Adapter
+10ec5000	Killer E5000 5GbE Controller
+10ec8125	RTL8125 2.5GbE Controller
+10ec8126	RTL8126 5GbE Controller
+10ec8127	RTL8127 10GbE Controller
+10ec8136	RTL810xE PCI Express Fast Ethernet controller
+10ec8137	RTL8104E PCIe Fast Ethernet Controller
+10ec8138	RT8139 (B/C) Cardbus Fast Ethernet Adapter
+10ec8139	RTL-8100/8101L/8139 PCI Fast Ethernet Adapter
+10ec8161	RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller
+10ec8167	RTL-8110SC/8169SC Gigabit Ethernet
+10ec8168	RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller
+10ec8169	RTL8169 PCI Gigabit Ethernet Controller
+10ec8171	RTL8191SEvA Wireless LAN Controller
+10ec8172	RTL8191SEvB Wireless LAN Controller
+10ec8173	RTL8192SE Wireless LAN Controller
+10ec8174	RTL8192SE Wireless LAN Controller
+10ec8176	RTL8188CE 802.11b/g/n WiFi Adapter
+10ec8177	RTL8191CE PCIe Wireless Network Adapter
+10ec8178	RTL8192CE PCIe Wireless Network Adapter
+10ec8179	RTL8188EE Wireless Network Adapter
+10ec8180	RTL8180L 802.11b MAC
+10ec8185	RTL-8185 IEEE 802.11a/b/g Wireless LAN Controller
+10ec818b	RTL8192EE PCIe Wireless Network Adapter
+10ec8190	RTL8190 802.11n PCI Wireless Network Adapter
+10ec8191	RTL8192CE PCIe Wireless Network Adapter
+10ec8192	RTL8192E/RTL8192SE Wireless LAN Controller
+10ec8193	RTL8192DE Wireless LAN Controller
+10ec8199	RTL8187SE Wireless LAN Controller
+10ec8723	RTL8723AE PCIe Wireless Network Adapter
+10ec8812	RTL8812AE 802.11ac PCIe Wireless Network Adapter
+10ec8813	RTL8813AE 802.11ac PCIe Wireless Network Adapter
+10ec8821	RTL8821AE 802.11ac PCIe Wireless Network Adapter
+10ec8852	RTL8852AE 802.11ax PCIe Wireless Network Adapter
+10ec8922	RTL8922AE 802.11be PCIe Wireless Network Adapter
+10ec892d	RTL8922DE-VS 802.11be PCIe Wireless Network Adapter
+10ec895d	RTL8922DE-VV 802.11be PCIe Wireless Network Adapter
+10eca85a	RTL8852AE WiFi 6 802.11ax PCIe Adapter
+10ecb520	RTL8852BE-VT PCIe 802.11ax Wireless Network Controller
+10ecb723	RTL8723BE PCIe Wireless Network Adapter
+10ecb821	RTL8821CE PCIe 802.11ac Wireless Network Controller
+10ecb822	RTL8822BE 802.11a/b/g/n/ac WiFi adapter
+10ecb851	RTL8851BE PCIe 802.11ax Wireless Network Controller
+10ecb852	RTL8852BE PCIe 802.11ax Wireless Network Controller
+10ecb85b	RTL8852BE PCIe 802.11ax Wireless Network Controller [1T1R]
+10ecc821	RTL8821CE 802.11ac PCIe Wireless Network Adapter
+10ecc822	RTL8822CE 802.11ac PCIe Wireless Network Adapter
+10ecc82f	RTL8822CE 802.11ac PCIe Wireless Network Adapter
+10ecc852	RTL8852CE PCIe 802.11ax Wireless Network Controller
+10ecd723	RTL8723DE 802.11b/g/n PCIe Adapter
+v11ab	Marvell Technology Group Ltd.
+11ab0f53	88E6318 Link Street network controller
+11ab138f	W8300 802.11 Adapter (rev 07)
+11ab1fa6	Marvell W8300 802.11 Adapter
+11ab1fa7	88W8310 and 88W8000G [Libertas] 802.11g client chipset
+11ab1faa	88w8335 [Libertas] 802.11b/g Wireless
+11ab2a01	88W8335 [Libertas] 802.11b/g Wireless
+11ab2a02	88W8361 [TopDog] 802.11n Wireless
+11ab2a08	88W8362e [TopDog] 802.11a/b/g/n Wireless
+11ab2a0a	88W8363 [TopDog] 802.11n Wireless
+11ab2a0b	88W8363 [TopDog] 802.11n Wireless
+11ab2a0c	88W8363 [TopDog] 802.11n Wireless
+11ab2a24	88W8363 [TopDog] 802.11n Wireless
+11ab2a2b	88W8687 [TopDog] 802.11b/g Wireless
+11ab2a30	88W8687 [TopDog] 802.11b/g Wireless
+11ab2a40	88W8366 [TopDog] 802.11n Wireless
+11ab2a41	88W8366 [TopDog] 802.11n Wireless
+11ab2a42	88W8366 [TopDog] 802.11n Wireless
+11ab2a43	88W8366 [TopDog] 802.11n Wireless
+11ab2a55	88W8864 [Avastar] 802.11ac Wireless
+11ab2b36	88W8764 [Avastar] 802.11n Wireless
+11ab2b38	88W8897 [AVASTAR] 802.11ac Wireless
+11ab2b40	88W8964 [Avastar] 802.11ac Wireless
+11ab4320	88E8001 Gigabit Ethernet Controller
+11ab4340	88E8021 PCI-X IPMI Gigabit Ethernet Controller
+11ab4341	88E8022 PCI-X IPMI Gigabit Ethernet Controller
+11ab4342	88E8061 PCI-E IPMI Gigabit Ethernet Controller
+11ab4343	88E8062 PCI-E IPMI Gigabit Ethernet Controller
+11ab4344	88E8021 PCI-X IPMI Gigabit Ethernet Controller
+11ab4345	88E8022 PCI-X IPMI Gigabit Ethernet Controller
+11ab4346	88E8061 PCI-E IPMI Gigabit Ethernet Controller
+11ab4347	88E8062 PCI-E IPMI Gigabit Ethernet Controller
+11ab4350	88E8035 PCI-E Fast Ethernet Controller
+11ab4351	88E8036 PCI-E Fast Ethernet Controller
+11ab4352	88E8038 PCI-E Fast Ethernet Controller
+11ab4353	88E8039 PCI-E Fast Ethernet Controller
+11ab4354	88E8040 PCI-E Fast Ethernet Controller
+11ab4355	88E8040T PCI-E Fast Ethernet Controller
+11ab4356	88EC033 PCI-E Fast Ethernet Controller
+11ab4357	88E8042 PCI-E Fast Ethernet Controller
+11ab435a	88E8048 PCI-E Fast Ethernet Controller
+11ab4360	88E8052 PCI-E ASF Gigabit Ethernet Controller
+11ab4361	88E8050 PCI-E ASF Gigabit Ethernet Controller
+11ab4362	88E8053 PCI-E Gigabit Ethernet Controller
+11ab4363	88E8055 PCI-E Gigabit Ethernet Controller
+11ab4364	88E8056 PCI-E Gigabit Ethernet Controller
+11ab4365	88E8070 based Ethernet Controller
+11ab4366	88EC036 PCI-E Gigabit Ethernet Controller
+11ab4367	88EC032 Ethernet Controller
+11ab4368	88EC034 Ethernet Controller
+11ab4369	88EC042 Ethernet Controller
+11ab436a	88E8058 PCI-E Gigabit Ethernet Controller
+11ab436b	88E8071 PCI-E Gigabit Ethernet Controller
+11ab436c	88E8072 PCI-E Gigabit Ethernet Controller
+11ab436d	88E8055 PCI-E Gigabit Ethernet Controller
+11ab4370	88E8075 PCI-E Gigabit Ethernet Controller
+11ab4380	88E8057 PCI-E Gigabit Ethernet Controller
+11ab4381	Yukon Optima 88E8059 [PCIe Gigabit Ethernet Controller with AVB]
+11ab5005	Belkin F5D5005 Gigabit Desktop Network PCI Card
+11abd40f	Bobcat3 Ethernet Switch
+v14c3	MEDIATEK Corp.
+14c30608	MT7921K (RZ608) Wi-Fi 6E 80MHz
+14c30616	MT7922 802.11ax PCI Express Wireless Network Adapter
+14c30717	MT7925 (RZ717) Wi-Fi 7 160MHz
+14c34d75	T700 5G Modem [5G Solution 5000]
+14c37603	MT7603E 802.11bgn PCI Express Wireless Network Adapter
+14c37612	MT7612E 802.11acbgn PCI Express Wireless Network Adapter
+14c37615	MT7615E 802.11ac PCI Express Wireless Network Adapter
+14c37630	MT7630e 802.11bgn Wireless Network Adapter
+14c37650	MT7650 802.11ac
+14c37662	MT7662E 802.11ac PCI Express Wireless Network Adapter
+14c37663	MT7663 802.11ac PCI Express Wireless Network Adapter
+14c37902	MT7902 802.11ax PCIe Wireless Network Adapter [Filogic 310]
+14c37906	MT7916A/MT7916D normal link PCIe Wi-Fi 6(802.11ax) 160MHz 2x2 Wireless Network Adapter [Filogic 630]
+14c37915	MT7915A/MT7915D normal link PCIe Wi-Fi 6(802.11ax) 80MHz 4x4/2x2 Wireless Network Adapter [Filogic 615]
+14c37916	MT7915A/MT7915D hif link PCIe Wi-Fi 6(802.11ax) 80MHz 4x4/2x2 Wireless Network Adapter [Filogic 615]
+14c37922	MT7922 802.11ax PCI Express Wireless Network Adapter
+14c37925	MT7925 802.11be 160MHz 2x2 PCIe Wireless Network Adapter [Filogic 360]
+14c37927	MT7927 802.11be 320MHz 2x2 PCIe Wireless Network Adapter [Filogic 380]
+14c37961	MT7921 802.11ax PCIe Wireless Network Adapter [Filogic 330]
+14c37990	MT7996 primary link PCIe Wi-Fi 7(802.11be) 320MHz Wireless Network Adapter [Filogic 680]
+14c37991	MT7996 secondary link PCIe Wi-Fi 7(802.11be) 320MHz Wireless Network Adapter [Filogic 680]
+14c37992	MT7992 primary link PCIe Wi-Fi 7(802.11be) 160MHz Wireless Network Adapter [Filogic 660]
+14c3799a	MT7992 secondary link PCIe Wi-Fi 7(802.11be) 160MHz Wireless Network Adapter [Filogic 660]
+v14e4	Broadcom Inc. and subsidiaries
+14e40576	BCM43224 802.11a/b/g/n
+14e40806	Sentry5 Ethernet Controller
+14e41600	NetXtreme BCM5752 Gigabit Ethernet PCI Express
+14e41601	NetXtreme BCM5752M Gigabit Ethernet PCI Express
+14e41604	BCM5745X NetXtreme-E Ethernet Partition
+14e41605	BCM5745X NetXtreme-E RDMA Partition
+14e41606	BCM5745X NetXtreme-E RDMA Virtual Function
+14e41609	BCM5745X NetXtreme-E Ethernet Virtual Function
+14e41614	BCM57454 NetXtreme-E 10Gb/25Gb/40Gb/50Gb/100Gb Ethernet
+14e41639	NetXtreme II BCM5709 Gigabit Ethernet
+14e4163a	NetXtreme II BCM5709S Gigabit Ethernet
+14e4163b	NetXtreme II BCM5716 Gigabit Ethernet
+14e4163c	NetXtreme II BCM5716S Gigabit Ethernet
+14e4163d	NetXtreme II BCM57811 10-Gigabit Ethernet
+14e4163e	NetXtreme II BCM57811 10 Gigabit Ethernet Multi Function
+14e4163f	NetXtreme II BCM57811 10-Gigabit Ethernet Virtual Function
+14e41641	NetXtreme BCM57787 Gigabit Ethernet PCIe
+14e41642	NetXtreme BCM57764 Gigabit Ethernet PCIe
+14e41643	NetXtreme BCM5725 Gigabit Ethernet PCIe
+14e41644	NetXtreme BCM5700 Gigabit Ethernet
+14e41645	NetXtreme BCM5701 Gigabit Ethernet
+14e41646	NetXtreme BCM5702 Gigabit Ethernet
+14e41647	NetXtreme BCM5703 Gigabit Ethernet
+14e41648	NetXtreme BCM5704 Gigabit Ethernet
+14e41649	NetXtreme BCM5704S_2 Gigabit Ethernet
+14e4164a	NetXtreme II BCM5706 Gigabit Ethernet
+14e4164c	NetXtreme II BCM5708 Gigabit Ethernet
+14e4164d	NetXtreme BCM5702FE Gigabit Ethernet
+14e4164e	NetXtreme II BCM57710 10-Gigabit PCIe [Everest]
+14e4164f	NetXtreme II BCM57711 10-Gigabit PCIe
+14e41650	NetXtreme II BCM57711E 10-Gigabit PCIe
+14e41653	NetXtreme BCM5705 Gigabit Ethernet
+14e41654	NetXtreme BCM5705_2 Gigabit Ethernet
+14e41655	NetXtreme BCM5717 Gigabit Ethernet PCIe
+14e41656	NetXtreme BCM5718 Gigabit Ethernet PCIe
+14e41657	NetXtreme BCM5719 Gigabit Ethernet PCIe
+14e41659	NetXtreme BCM5721 Gigabit Ethernet PCI Express
+14e4165a	NetXtreme BCM5722 Gigabit Ethernet PCI Express
+14e4165b	NetXtreme BCM5723 Gigabit Ethernet PCIe
+14e4165c	NetXtreme BCM5724 Gigabit Ethernet PCIe
+14e4165d	NetXtreme BCM5705M Gigabit Ethernet
+14e4165e	NetXtreme BCM5705M_2 Gigabit Ethernet
+14e4165f	NetXtreme BCM5720 Gigabit Ethernet PCIe
+14e41662	NetXtreme II BCM57712 10 Gigabit Ethernet
+14e41663	NetXtreme II BCM57712 10 Gigabit Ethernet Multi Function
+14e41665	NetXtreme BCM5717 Gigabit Ethernet PCIe
+14e41668	NetXtreme BCM5714 Gigabit Ethernet
+14e41669	NetXtreme 5714S Gigabit Ethernet
+14e4166a	NetXtreme BCM5780 Gigabit Ethernet
+14e4166b	NetXtreme BCM5780S Gigabit Ethernet
+14e4166f	NetXtreme II BCM57712 10 Gigabit Ethernet Virtual Function
+14e41672	NetXtreme BCM5754M Gigabit Ethernet PCI Express
+14e41673	NetXtreme BCM5755M Gigabit Ethernet PCI Express
+14e41674	NetXtreme BCM5756ME Gigabit Ethernet PCI Express
+14e41677	NetXtreme BCM5751 Gigabit Ethernet PCI Express
+14e41678	NetXtreme BCM5715 Gigabit Ethernet
+14e41679	NetXtreme BCM5715S Gigabit Ethernet
+14e4167a	NetXtreme BCM5754 Gigabit Ethernet PCI Express
+14e4167b	NetXtreme BCM5755 Gigabit Ethernet PCI Express
+14e4167d	NetXtreme BCM5751M Gigabit Ethernet PCI Express
+14e4167e	NetXtreme BCM5751F Fast Ethernet PCI Express
+14e4167f	NetLink BCM5787F Fast Ethernet PCI Express
+14e41680	NetXtreme BCM5761e Gigabit Ethernet PCIe
+14e41681	NetXtreme BCM5761 Gigabit Ethernet PCIe
+14e41682	NetXtreme BCM57762 Gigabit Ethernet PCIe
+14e41683	NetXtreme BCM57767 Gigabit Ethernet PCIe
+14e41684	NetXtreme BCM5764M Gigabit Ethernet PCIe
+14e41685	NetXtreme II BCM57500S Gigabit Ethernet
+14e41686	NetXtreme BCM57766 Gigabit Ethernet PCIe
+14e41687	NetXtreme BCM5762 Gigabit Ethernet PCIe
+14e41688	NetXtreme BCM5761 10/100/1000BASE-T Ethernet
+14e4168a	NetXtreme II BCM57800 1/10 Gigabit Ethernet
+14e4168d	NetXtreme II BCM57840 10/20 Gigabit Ethernet
+14e4168e	NetXtreme II BCM57810 10 Gigabit Ethernet
+14e41690	NetXtreme BCM57760 Gigabit Ethernet PCIe
+14e41691	NetLink BCM57788 Gigabit Ethernet PCIe
+14e41692	NetLink BCM57780 Gigabit Ethernet PCIe
+14e41693	NetLink BCM5787M Gigabit Ethernet PCI Express
+14e41694	NetLink BCM57790 Gigabit Ethernet PCIe
+14e41696	NetXtreme BCM5782 Gigabit Ethernet
+14e41698	NetLink BCM5784M Gigabit Ethernet PCIe
+14e41699	NetLink BCM5785 Gigabit Ethernet
+14e4169a	NetLink BCM5786 Gigabit Ethernet PCI Express
+14e4169b	NetLink BCM5787 Gigabit Ethernet PCI Express
+14e4169c	NetXtreme BCM5788 Gigabit Ethernet
+14e4169d	NetLink BCM5789 Gigabit Ethernet PCI Express
+14e416a0	NetLink BCM5785 Fast Ethernet
+14e416a1	BCM57840 NetXtreme II 10 Gigabit Ethernet
+14e416a2	BCM57840 NetXtreme II 10/20-Gigabit Ethernet
+14e416a3	NetXtreme BCM57786 Gigabit Ethernet PCIe
+14e416a4	BCM57840 NetXtreme II Ethernet Multi Function
+14e416a5	NetXtreme II BCM57800 1/10 Gigabit Ethernet Multi Function
+14e416a6	NetXtreme BCM5702X Gigabit Ethernet
+14e416a7	NetXtreme BCM5703X Gigabit Ethernet
+14e416a8	NetXtreme BCM5704S Gigabit Ethernet
+14e416a9	NetXtreme II BCM57800 1/10 Gigabit Ethernet Virtual Function
+14e416aa	NetXtreme II BCM5706S Gigabit Ethernet
+14e416ab	NetXtreme II BCM57840 10/20 Gigabit Ethernet Multi Function
+14e416ac	NetXtreme II BCM5708S Gigabit Ethernet
+14e416ad	NetXtreme II BCM57840 10/20 Gigabit Ethernet Virtual Function
+14e416ae	NetXtreme II BCM57810 10 Gigabit Ethernet Multi Function
+14e416af	NetXtreme II BCM57810 10 Gigabit Ethernet Virtual Function
+14e416b0	NetXtreme BCM57761 Gigabit Ethernet PCIe
+14e416b1	NetLink BCM57781 Gigabit Ethernet PCIe
+14e416b2	NetLink BCM57791 Gigabit Ethernet PCIe
+14e416b3	NetXtreme BCM57786 Gigabit Ethernet PCIe
+14e416b4	NetXtreme BCM57765 Gigabit Ethernet PCIe
+14e416b5	NetLink BCM57785 Gigabit Ethernet PCIe
+14e416b6	NetLink BCM57795 Gigabit Ethernet PCIe
+14e416b7	NetXtreme BCM57782 Gigabit Ethernet PCIe
+14e416c1	NetXtreme-E RDMA Virtual Function
+14e416c6	NetXtreme BCM5702A3 Gigabit Ethernet
+14e416c7	NetXtreme BCM5703 Gigabit Ethernet
+14e416c8	BCM57301 NetXtreme-C 10Gb Ethernet Controller
+14e416c9	BCM57302 NetXtreme-C 10Gb/25Gb Ethernet Controller
+14e416ca	BCM57304 NetXtreme-C 10Gb/25Gb/40Gb/50Gb Ethernet Controller
+14e416cb	NetXtreme-C Ethernet Virtual Function
+14e416cc	BCM57417 NetXtreme-E Ethernet Partition
+14e416ce	BCM57311 NetXtreme-C 10Gb RDMA Ethernet Controller
+14e416cf	BCM57312 NetXtreme-C 10Gb/25Gb RDMA Ethernet Controller
+14e416d0	BCM57402 NetXtreme-E 10Gb Ethernet Controller
+14e416d1	BCM57404 NetXtreme-E 10Gb/25Gb Ethernet Controller
+14e416d2	BCM57406 NetXtreme-E 10GBASE-T Ethernet Controller
+14e416d3	NetXtreme-E Ethernet Virtual Function
+14e416d4	BCM57402 NetXtreme-E Ethernet Partition
+14e416d5	BCM57407 NetXtreme-E 10GBase-T Ethernet Controller
+14e416d6	BCM57412 NetXtreme-E 10Gb RDMA Ethernet Controller
+14e416d7	BCM57414 NetXtreme-E 10Gb/25Gb RDMA Ethernet Controller
+14e416d8	BCM57416 NetXtreme-E Dual-Media 10G RDMA Ethernet Controller
+14e416d9	BCM57417 NetXtreme-E 10GBASE-T RDMA Ethernet Controller
+14e416dc	NetXtreme-E Ethernet Virtual Function
+14e416dd	NetLink BCM5781 Gigabit Ethernet PCI Express
+14e416de	BCM57412 NetXtreme-E Ethernet Partition
+14e416df	BCM57314 NetXtreme-C 10Gb/25Gb/40Gb/50Gb RDMA Ethernet Controller
+14e416e1	NetXtreme-C Ethernet Virtual Function
+14e416e2	BCM57417 NetXtreme-E 10Gb/25Gb RDMA Ethernet Controller
+14e416e3	BCM57416 NetXtreme-E 10Gb RDMA Ethernet Controller
+14e416e5	NetXtreme-C RDMA Virtual Function
+14e416e7	BCM57404 NetXtreme-E Ethernet Partition
+14e416e8	BCM57406 NetXtreme-E Ethernet Partition
+14e416e9	BCM57407 NetXtreme-E 25Gb Ethernet Controller
+14e416eb	BCM57412 NetXtreme-E RDMA Partition
+14e416ec	BCM57414 NetXtreme-E Ethernet Partition
+14e416ed	BCM57414 NetXtreme-E RDMA Partition
+14e416ee	BCM57416 NetXtreme-E Ethernet Partition
+14e416ef	BCM57416 NetXtreme-E RDMA Partition
+14e416f1	BCM57452 NetXtreme-E 10Gb/25Gb/40Gb/50Gb Ethernet
+14e416f3	NetXtreme BCM5727 Gigabit Ethernet PCIe
+14e416f7	NetXtreme BCM5753 Gigabit Ethernet PCI Express
+14e416fd	NetXtreme BCM5753M Gigabit Ethernet PCI Express
+14e416fe	NetXtreme BCM5753F Fast Ethernet PCI Express
+14e4170d	NetXtreme BCM5901 100Base-TX
+14e4170e	NetXtreme BCM5901 100Base-TX
+14e41712	NetLink BCM5906 Fast Ethernet PCI Express
+14e41713	NetLink BCM5906M Fast Ethernet PCI Express
+14e41750	BCM57508 NetXtreme-E 10Gb/25Gb/40Gb/50Gb/100Gb/200Gb Ethernet
+14e41751	BCM57504 NetXtreme-E 10Gb/25Gb/40Gb/50Gb/100Gb Ethernet
+14e41752	BCM57502 NetXtreme-E 10Gb/25Gb/40Gb/50Gb Ethernet
+14e41760	BCM57608 25Gb/50Gb/100Gb/200Gb/400Gb Ethernet
+14e41780	BCM57708 50Gb/100Gb/200Gb/400Gb/800Gb Ethernet
+14e41800	BCM57502 NetXtreme-E Ethernet Partition
+14e41801	BCM57504 NetXtreme-E Ethernet Partition
+14e41802	BCM57508 NetXtreme-E Ethernet Partition
+14e41803	BCM57502 NetXtreme-E RDMA Partition
+14e41804	BCM57504 NetXtreme-E RDMA Partition
+14e41805	BCM57508 NetXtreme-E RDMA Partition
+14e41806	BCM5750X NetXtreme-E Ethernet Virtual Function
+14e41807	BCM5750X NetXtreme-E RDMA Virtual Function
+14e41808	BCM5750X NetXtreme-E Ethernet Virtual Function
+14e41809	BCM5750X NetXtreme-E RDMA Virtual Function
+14e41819	BCM5760X Ethernet Virtual Function
+14e44220	802-11b/g Wireless PCI controller, packaged as a Linksys WPC54G ver 1.2 PCMCIA card
+14e44222	NetXtreme BCM5753M Gigabit Ethernet PCI Express
+14e44301	BCM4301 802.11b Wireless LAN Controller
+14e44306	BCM4306 802.11bg Wireless LAN controller
+14e44307	BCM4306 802.11bg Wireless LAN Controller
+14e44311	BCM4311 802.11b/g WLAN
+14e44312	BCM4311 802.11a/b/g
+14e44313	BCM4311 802.11a
+14e44315	BCM4312 802.11b/g LP-PHY
+14e44318	BCM4318 [AirForce One 54g] 802.11g Wireless LAN Controller
+14e44319	BCM4318 [AirForce 54g] 802.11a/b/g PCI Express Transceiver
+14e44320	BCM4306 802.11b/g Wireless LAN Controller
+14e44321	BCM4321 802.11a Wireless Network Controller
+14e44322	BCM4322 802.11bgn Wireless Network Controller
+14e44324	BCM4309 802.11abg Wireless Network Controller
+14e44325	BCM4306 802.11bg Wireless Network Controller
+14e44328	BCM4321 802.11a/b/g/n
+14e44329	BCM4321 802.11b/g/n
+14e4432a	BCM4321 802.11an Wireless Network Controller
+14e4432b	BCM4322 802.11a/b/g/n Wireless LAN Controller
+14e4432c	BCM4322 802.11b/g/n
+14e4432d	BCM4322 802.11an Wireless Network Controller
+14e44331	BCM4331 802.11a/b/g/n
+14e44344	EDGE/GPRS data and 802.11b/g combo cardbus [GC89]
+14e44350	BCM43222 Wireless Network Adapter
+14e44351	BCM43222 802.11abgn Wireless Network Adapter
+14e44353	BCM43224 802.11a/b/g/n
+14e44357	BCM43225 802.11b/g/n
+14e44358	BCM43227 802.11b/g/n
+14e44359	BCM43228 802.11a/b/g/n
+14e44360	BCM4360 802.11ac Wireless Network Adapter
+14e44365	BCM43142 802.11b/g/n
+14e443a0	BCM4360 802.11ac Dual Band Wireless Network Adapter
+14e443a1	BCM4360 802.11ac 2,4G Wireless Network Adapter
+14e443a2	BCM4360 802.11ac 5G Wireless Network Adapter
+14e443a3	BCM4350 802.11ac Wireless Network Adapter
+14e443a9	BCM43217 802.11b/g/n
+14e443aa	BCM43131 802.11b/g/n
+14e443ae	BCM43162 802.11ac Wireless Network Adapter
+14e443b1	BCM4352 802.11ac Dual Band Wireless Network Adapter
+14e443ba	BCM43602 802.11ac Wireless LAN SoC
+14e443bb	BCM43602 802.11ac Wireless LAN SoC
+14e443bc	BCM43602 802.11ac Wireless LAN SoC
+14e443c3	BCM4366/BCM43465 802.11ac Wave2 4x4 Wireless Network Adapter
+14e443d3	BCM43567 802.11ac Wireless Network Adapter
+14e443d9	BCM43570 802.11ac Wireless Network Adapter
+14e443dc	BCM4355 802.11ac Wireless LAN SoC
+14e443df	BCM4354 802.11ac Wireless LAN SoC
+14e443e9	BCM4358 802.11ac Wireless LAN SoC
+14e443ec	BCM4356 802.11ac Wireless Network Adapter
+14e44415	BCM4359 802.11ac Dual-Band Wireless Network Controller
+14e4441f	BCM4361 802.11ac Dual-Band Wireless Network Controller
+14e44420	BCM4361 802.11ac 2.4 GHz Wireless Network Controller
+14e44421	BCM4361 802.11ac 5 GHz Wireless Network Controller
+14e44425	BCM4378 802.11ax Dual Band Wireless Network Adapter
+14e44433	BCM4387 802.11ax Dual Band Wireless LAN Controller
+14e44434	BCM4388 802.11ax Dual Band Wireless LAN Controller
+14e44464	BCM4364 802.11ac Wireless Network Adapter
+14e44488	BCM4377b Wireless Network Adapter
+14e4449d	BCM43752 802.11ax Dual Band Wireless LAN Controller
+14e44613	BCM4610 Sentry5 Ethernet Controller
+14e44705	BCM4704 Sentry5 802.11b Wireless LAN Controller
+14e44706	BCM4704 Sentry5 Ethernet Controller
+14e44713	Sentry5 Ethernet Controller
+14e44715	BCM47xx Sentry5 USB / Ethernet Controller
+14e44727	BCM4313 802.11bgn Wireless Network Adapter
+14e45600	BCM5600 StrataSwitch 24+2 Ethernet Switch Controller
+14e45605	BCM5605 StrataSwitch 24+2 Ethernet Switch Controller
+14e45615	BCM5615 StrataSwitch 24+2 Ethernet Switch Controller
+14e45625	BCM5625 StrataSwitch 24+2 Ethernet Switch Controller
+14e45645	BCM5645 StrataSwitch 24+2 Ethernet Switch Controller
+14e45670	BCM5670 8-Port 10GE Ethernet Switch Fabric
+14e45680	BCM5680 G-Switch 8 Port Gigabit Ethernet Switch Controller
+14e45690	BCM5690 12-port Multi-Layer Gigabit Ethernet Switch
+14e45691	BCM5691 GE/10GE 8+2 Gigabit Ethernet Switch Controller
+14e45692	BCM5692 12-port Multi-Layer Gigabit Ethernet Switch
+14e45695	BCM5695 12-port + HiGig Multi-Layer Gigabit Ethernet Switch
+14e45698	BCM5698 12-port Multi-Layer Gigabit Ethernet Switch
+14e4a8d8	BCM43224/5 Wireless Network Adapter
+14e4aa52	BCM43602 802.11ac Wireless LAN SoC
+14e4b302	BCM56302 StrataXGS 24x1GE 2x10GE Switch Controller
+14e4b334	BCM56334 StrataXGS 24x1GE 4x10GE Switch Controller
+14e4b800	BCM56800 StrataXGS 10GE Switch Controller
+14e4b842	BCM56842 Trident 10GE Switch Controller
+14e4b996	BCM56996 106G Switch ASIC [Tomahawk4G]
+14e4b998	BCM56998 106G Switch ASIC [Tomahawk4GT]
+14e4b999	BCM56999 106G Switch ASIC [Tomahawk4D]
+14e4d802	BCM58802 Stingray 50Gb Ethernet SoC
+14e4d804	BCM58804 Stingray 100Gb Ethernet SoC
+v15b3	Mellanox Technologies
+15b30191	MT25408 [ConnectX IB Flash Recovery]
+15b301f6	MT27500 Family [ConnectX-3 Flash Recovery]
+15b301f8	MT27520 Family [ConnectX-3 Pro Flash Recovery]
+15b30209	MT27700 Family [ConnectX-4 Flash Recovery]
+15b3020b	MT27710 Family [ConnectX-4 Lx Flash Recovery]
+15b3020d	MT28800 Family [ConnectX-5 Flash Recovery]
+15b3020f	MT28908A0 Family [ConnectX-6 Flash Recovery]
+15b30210	MT28908A0 Family [ConnectX-6 Secure Flash Recovery]
+15b30212	MT2892 Family [ConnectX-6 Dx Flash Recovery]
+15b30213	MT2892 Family [ConnectX-6 Dx Secure Flash Recovery]
+15b30216	MT2894 Family [ConnectX-6 Lx Flash Recovery]
+15b30217	MT2894 Family [ConnectX-6 Lx Secure Flash Recovery]
+15b30218	MT2910 Family [ConnectX-7 Flash Recovery]
+15b30219	MT2910 Family [ConnectX-7 Secure Flash Recovery]
+15b3021e	CX8 Family [ConnectX-8 Flash Recovery]
+15b3021f	CX8 Family [ConnectX-8 Secure Flash Recovery]
+15b30222	CX8 PCIe Switch Family [ConnectX-8 PCIe Switch Flash Recovery]
+15b30223	CX8 PCIe Switch Family [ConnectX-8 PCIe Switch Secure Flash Recovery-RMA]
+15b30224	CX9 Family [ConnectX-9 Flash Recovery]
+15b30225	CX9 Family [ConnectX-9 Secure Flash Recovery-RMA]
+15b30226	CX10 Family [ConnectX-10 Flash Recovery]
+15b30227	CX10 Family [ConnectX-10 RMA]
+15b30228	CX9 PCIe Switch Family [ConnectX-9 PCIe Switch Flash Recovery]
+15b30229	CX9 PCIe Switch Family [ConnectX-9 PCIe Switch Secure Flash Recovery-RMA]
+15b3022a	CX11 Family [ConnectX-11 Flash Recovery]
+15b3022b	CX11 Family [ConnectX-11 RMA]
+15b30262	MT27710 [ConnectX-4 Lx Programmable] EN
+15b30263	MT27710 [ConnectX-4 Lx Programmable Virtual Function] EN
+15b31002	MT25400 Family [ConnectX-2 Virtual Function]
+15b31003	MT27500 Family [ConnectX-3]
+15b31004	MT27500/MT27520 Family [ConnectX-3/ConnectX-3 Pro Virtual Function]
+15b31007	MT27520 Family [ConnectX-3 Pro]
+15b31013	MT27700 Family [ConnectX-4]
+15b31014	MT27700 Family [ConnectX-4 Virtual Function]
+15b31015	MT27710 Family [ConnectX-4 Lx]
+15b31016	MT27710 Family [ConnectX-4 Lx Virtual Function]
+15b31017	MT27800 Family [ConnectX-5]
+15b31018	MT27800 Family [ConnectX-5 Virtual Function]
+15b31019	MT28800 Family [ConnectX-5 Ex]
+15b3101a	MT28800 Family [ConnectX-5 Ex Virtual Function]
+15b3101b	MT28908 Family [ConnectX-6]
+15b3101c	MT28908 Family [ConnectX-6 Virtual Function]
+15b3101d	MT2892 Family [ConnectX-6 Dx]
+15b3101e	ConnectX Family mlx5Gen Virtual Function
+15b3101f	MT2894 Family [ConnectX-6 Lx]
+15b31021	MT2910 Family [ConnectX-7]
+15b31023	CX8 Family [ConnectX-8]
+15b31024	CX8 PCIe Switch Family [ConnectX-8 PCIe Switch]
+15b31025	CX9 Family [ConnectX-9]
+15b31027	CX10 Family [ConnectX-10]
+15b31028	CX10 Family [ConnectX-10 Trusted Network Control Memory]
+15b31029	CX11 Family [ConnectX-11]
+15b3102a	CX11 Family [ConnectX-11 Trusted Network Control Memory]
+15b31974	MT28800 Family [ConnectX-5 PCIe Bridge]
+15b31976	MT28908 Family [ConnectX-6 PCIe Bridge]
+15b31977	MT2892 Family [ConnectX-6 Dx PCIe Bridge]
+15b31979	MT2910 Family [ConnectX-7 PCIe Bridge]
+15b3197c	ConnectX/BlueField Family mlx5Gen PCIe Bridge [PCIe Bridge]
+15b3197d	CX8 Family [ConnectX-8 PCIe Bridge]
+15b3197e	CX9 Family [ConnectX-9 PCIe Bridge]
+15b3197f	CX10 Family [ConnectX-10 PCIe Bridge]
+15b31980	CX11 Family [ConnectX-11 PCIe Bridge]
+15b32020	MT2892 Family [ConnectX-6 Dx Emulated PCIe Bridge]
+15b32023	MT2910 Family [ConnectX-7 Emulated PCIe Bridge]
+15b32025	ConnectX/BlueField Family mlx5Gen Emulated PCIe Bridge [Emulated PCIe Bridge]
+15b32101	CX10 Family [ConnectX-10 NVLink-C2C]
+15b32102	CX11 Family [ConnectX-11 NVLink-C2C]
+15b32300	ConnectX/BlueField Family Hardware Performance Monitors [HWPM]
+15b36340	MT25408A0-FCC-SI ConnectX, Dual Port 10Gb/s InfiniBand / 10GigE Adapter IC with PCIe 2.0 x8 2.5GT/s Interface
+15b3634a	MT25408A0-FCC-DI ConnectX, Dual Port 20Gb/s InfiniBand / 10GigE Adapter IC with PCIe 2.0 x8 2.5GT/s Interface
+15b36368	MT25448 [ConnectX EN 10GigE, PCIe 2.0 2.5GT/s]
+15b36372	MT25458 ConnectX EN 10GBASE-T PCIe 2.5 GT/s
+15b36732	MT25408A0-FCC-GI ConnectX, Dual Port 20Gb/s InfiniBand / 10GigE Adapter IC with PCIe 2.0 x8 5.0GT/s Interface
+15b3673c	MT25408A0-FCC-QI ConnectX, Dual Port 40Gb/s InfiniBand / 10GigE Adapter IC with PCIe 2.0 x8 5.0GT/s Interface
+15b36746	MT26438 [ConnectX VPI PCIe 2.0 5GT/s - IB QDR / 10GigE Virtualization+]
+15b36750	MT26448 [ConnectX EN 10GigE, PCIe 2.0 5GT/s]
+15b3675a	MT26458 ConnectX EN 10GBASE-T PCIe Gen2 5.0 GT/s
+15b36764	MT26468 [ConnectX EN 10GigE, PCIe 2.0 5GT/s Virtualization+]
+15b3676e	MT26478 [ConnectX EN 40GigE, PCIe 2.0 5GT/s]
+15b36778	MT26488 [ConnectX VPI PCIe 2.0 5GT/s - IB DDR / 10GigE Virtualization+]
+15b37102	NPS-400 network interface PF
+15b37103	NPS-400 network interface VF
+15b37122	NPS-600 network interface PF
+15b37123	NPS-600 network interface VF
+15b3a2d2	MT416842 BlueField integrated ConnectX-5 network controller
+15b3a2d6	MT42822 BlueField-2 integrated ConnectX-6 Dx network controller
+15b3a2d9	MT43162 BlueField-3 Lx integrated ConnectX-7 network controller
+15b3a2dc	MT43244 BlueField-3 integrated ConnectX-7 network controller
+15b3a2df	BF4 Family integrated network controller [BlueField-4 integrated network controller]
+15b3caf1	ConnectX-4 CAPI Function
+v168c	Qualcomm Atheros
+168c0007	AR5210 Wireless Network Adapter [AR5000 802.11a]
+168c0011	AR5211 Wireless Network Adapter [AR5001A 802.11a]
+168c0012	AR5211 Wireless Network Adapter [AR5001X 802.11ab]
+168c0013	AR5212/5213/2414 Wireless Network Adapter
+168c001a	AR2413/AR2414 Wireless Network Adapter [AR5005G(S) 802.11bg]
+168c001b	AR5413/AR5414 Wireless Network Adapter [AR5006X(S) 802.11abg]
+168c001c	AR242x / AR542x Wireless Network Adapter (PCI-Express)
+168c001d	AR2417 Wireless Network Adapter [AR5007G 802.11bg]
+168c0020	AR5513 802.11abg Wireless NIC
+168c0023	AR5416 Wireless Network Adapter [AR5008 802.11(a)bgn]
+168c0024	AR5418 Wireless Network Adapter [AR5008E 802.11(a)bgn] (PCI-Express)
+168c0027	AR9160 Wireless Network Adapter [AR9001 802.11(a)bgn]
+168c0029	AR922X Wireless Network Adapter
+168c002a	AR928X Wireless Network Adapter (PCI-Express)
+168c002b	AR9285 Wireless Network Adapter (PCI-Express)
+168c002c	AR2427 802.11bg Wireless Network Adapter (PCI-Express)
+168c002d	AR9227 Wireless Network Adapter
+168c002e	AR9287 Wireless Network Adapter (PCI-Express)
+168c0030	AR93xx Wireless Network Adapter
+168c0032	AR9485 Wireless Network Adapter
+168c0033	AR958x 802.11abgn Wireless Network Adapter
+168c0034	AR9462 Wireless Network Adapter
+168c0036	QCA9565 / AR9565 Wireless Network Adapter
+168c0037	AR9485 Wireless Network Adapter
+168c003c	QCA986x/988x 802.11ac Wireless Network Adapter
+168c003e	QCA6174 802.11ac Wireless Network Adapter
+168c0040	QCA9980/9990 802.11ac Wireless Network Adapter
+168c0041	QCA6164 802.11ac Wireless Network Adapter
+168c0042	QCA9377 802.11ac Wireless Network Adapter
+168c0046	QCA9984 802.11ac Wave 2 Wireless Network Adapter
+168c0050	QCA9887 802.11ac Wireless Network Adapter
+168c0207	AR5210 Wireless Network Adapter [AR5000 802.11a]
+168c1014	AR5212 802.11abg NIC
+168c9013	AR5002X Wireless Network Adapter
+168cff19	AR5006X Wireless Network Adapter
+168cff1b	AR2425 Wireless Network Adapter [AR5007EG 802.11bg]
+168cff1c	AR5008 Wireless Network Adapter
+168cff1d	AR922x Wireless Network Adapter
+v17cb	Qualcomm Technologies, Inc
+17cb0001	AGN100 802.11 a/b/g True MIMO Wireless Card
+17cb0002	AGN300 802.11 a/b/g True MIMO Wireless Card
+17cb010b	SM8250 PCIe Root Complex [Snapdragon 865/870 5G]
+17cb0304	SDX24 [Snapdragon X24 4G]
+17cb0306	SDX55 [Snapdragon X55 5G]
+17cb0308	SDX61/SDX62/SDX65 [Snapdragon 5G X6X-series]
+17cb1101	QCA6390 Wireless Network Adapter
+17cb1103	QCNFA765 Wireless Network Adapter
+17cb1104	QCN6024/9024/9074 Wireless Network Adapter
+17cb1107	NCM8x5/WCN785x Wi-Fi 7(802.11be) 320MHz 2x2 [FastConnect 7800]
+17cb1109	QCN62xx/92xx Wireless Network Adapter
+17cb1112	QCC2072 Wi-Fi 7(802.11be) 320MHz [FastConnect C7700]
+v1814	Ralink corp.
+18140101	Wireless PCI Adapter RT2400 / RT2460
+18140200	RT2500 802.11g PCI [PC54G2]
+18140201	RT2500 Wireless 802.11bg
+18140300	Wireless Adapter Canyon CN-WF511
+18140301	RT2561/RT61 802.11g PCI
+18140302	RT2561/RT61 rev B 802.11g
+18140401	RT2600 802.11 MIMO
+18140601	RT2800 802.11n PCI
+18140681	RT2890 Wireless 802.11n PCIe
+18140701	RT2760 Wireless 802.11n 1T/2R
+18140781	RT2790 Wireless 802.11n 1T/2R PCIe
+18143060	RT3060 Wireless 802.11n 1T/1R
+18143062	RT3062 Wireless 802.11n 2T/2R
+18143090	RT3090 Wireless 802.11n 1T/1R PCIe
+18143091	RT3091 Wireless 802.11n 1T/2R PCIe
+18143092	RT3092 Wireless 802.11n 2T/2R PCIe
+18143290	RT3290 Wireless 802.11n 1T/1R PCIe
+18143592	RT3592 Wireless 802.11abgn 2T/2R PCIe
+1814359f	RT3592 PCIe Wireless Network Adapter
+18145360	RT5360 Wireless 802.11n 1T/1R
+18145362	RT5362 PCI 802.11n Wireless Network Adapter
+18145390	RT5390 Wireless 802.11n 1T/1R PCIe
+18145392	RT5392 PCIe Wireless Network Adapter
+1814539b	RT5390R 802.11bgn PCIe Wireless Network Adapter
+1814539f	RT5390 [802.11 b/g/n 1T1R G-band PCI Express Single Chip]
+18145592	RT5592 PCIe Wireless Network Adapter
+1814e932	RT2560F 802.11 b/g PCI
+v1969	Qualcomm Atheros
+19691026	AR8121/AR8113/AR8114 Gigabit or Fast Ethernet
+19691048	Attansic L1 Gigabit Ethernet
+19691062	AR8132 Fast Ethernet
+19691063	AR8131 Gigabit Ethernet
+19691066	Attansic L2c Gigabit Ethernet
+19691067	Attansic L1c Gigabit Ethernet
+19691073	AR8151 v1.0 Gigabit Ethernet
+19691083	AR8151 v2.0 Gigabit Ethernet
+19691090	AR8162 Fast Ethernet
+19691091	AR8161 Gigabit Ethernet
+196910a0	QCA8172 Fast Ethernet
+196910a1	QCA8171 Gigabit Ethernet
+19692048	Attansic L2 Fast Ethernet
+19692060	AR8152 v1.1 Fast Ethernet
+19692062	AR8152 v2.0 Fast Ethernet
+1969e091	Killer E220x Gigabit Ethernet Controller
+1969e0a1	Killer E2400 Gigabit Ethernet Controller
+1969e0b1	Killer E2500 Gigabit Ethernet Controller
+v1b4b	Marvell Technology Group Ltd.
+1b4b2b42	88W8997 2.4/5 GHz Dual-Band 2x2 Wi-Fi® 5 (802.11ac) + Bluetooth® 5.3 Solution
+1b4b2b43	NXP 88W9098 Wi-Fi 6 (ax) MAC #1
+1b4b2b44	NXP 88W9098 Wi-Fi 6 (ax) MAC #2
+1b4b2b56	NXP IW620 Wi-Fi 6 (ax) + Bluetooth 5.3 Combo
+v1d6a	Aquantia Corp.
+1d6a0001	AQC107 NBase-T/IEEE 802.3bz Ethernet Controller [AQtion]
+1d6a00b1	AQtion AQC100 NBase-T/IEEE 802.3an Ethernet Controller [Atlantic 10G]
+1d6a00c0	Antigua NBase-T/IEEE 802.3an Ethernet Controller - Engineering Sample
+1d6a04c0	AQtion AQC113 NBase-T/IEEE 802.3an Ethernet Controller [Antigua 10G]
+1d6a07b1	AQtion AQC107 NBase-T/IEEE 802.3an Ethernet Controller [Atlantic 10G]
+1d6a08b1	AQC108 NBase-T/IEEE 802.3bz Ethernet Controller [AQtion]
+1d6a11b1	AQC111 NBase-T/IEEE 802.3bz Ethernet Controller [AQtion]
+1d6a12b1	AQC112 NBase-T/IEEE 802.3bz Ethernet Controller [AQtion]
+1d6a12c0	AQtion AQC115C NBase-T/IEEE 802.3bz Ethernet Controller [Antigua 2.5G]
+1d6a14c0	AQC113C NBase-T/IEEE 802.3an Ethernet Controller [Marvell Scalable mGig]
+1d6a80b1	AQtion AQC100S NBase-T/IEEE 802.3an Ethernet Controller [Atlantic 10G]
+1d6a87b1	AQtion AQC107S NBase-T/IEEE 802.3an Ethernet Controller [Atlantic 10G]
+1d6a93c0	AQtion AQC114CS NBase-T/IEEE 802.3bz Ethernet Controller [Antigua 5G]
+1d6a94c0	AQtion AQC113CS NBase-T/IEEE 802.3an Ethernet Controller [Antigua 10G]
+1d6ad107	AQtion AQC107 NBase-T/IEEE 802.3an Ethernet Controller [Atlantic 10G]
+1d6ad108	AQC108 NBase-T/IEEE 802.3bz Ethernet Controller [AQtion]
+v8086	Intel Corporation
+80860039	21145 Fast Ethernet
+80860083	Centrino Wireless-N 1000 [Condor Peak]
+80860084	Centrino Wireless-N 1000 [Condor Peak]
+8086008a	Centrino Wireless-N 1030 [Rainbow Peak]
+8086008b	Centrino Wireless-N 1030 [Rainbow Peak]
+808602f0	400 Series Chipset Family On-Package CNVi WiFi
+80860438	DH8900CC Series Gigabit Network Connection
+8086043a	DH8900CC Series Gigabit Fiber Network Connection
+8086043c	DH8900CC Series Gigabit Backplane Network Connection
+80860440	DH8900CC Series Gigabit SFP Network Connection
+808606f0	400 Series Chipset Family CNVi Wi-Fi
+80860885	Centrino Wireless-N + WiMAX 6150
+80860886	Centrino Wireless-N + WiMAX 6150
+80860887	Centrino Wireless-N 2230
+80860888	Centrino Wireless-N 2230
+80860890	Centrino Wireless-N 2200
+80860891	Centrino Wireless-N 2200
+80860892	Centrino Wireless-N 135
+80860893	Centrino Wireless-N 135
+80860894	Centrino Wireless-N 105
+80860895	Centrino Wireless-N 105
+80860896	Centrino Wireless-N 130
+80860897	Centrino Wireless-N 130
+808608ae	Centrino Wireless-N 100
+808608af	Centrino Wireless-N 100
+808608b1	Wireless 7260
+808608b2	Wireless 7260
+808608b3	Wireless 3160
+808608b4	Wireless 3160
+80860937	Quark SoC X1000 10/100 Ethernet MAC
+8086093c	WiGig(802.11ad) wireless network connection
+8086095a	Wireless 7265
+8086095b	Wireless 7265
+80860cf8	Ethernet Controller X710 Intel(R) FPGA Programmable Acceleration Card N3000 for Networking
+80860d4c	400 Series Chipset Family GbE Controller (Corporate/vPro)
+80860d4d	400 Series Chipset Family GbE Controller (Consumer)
+80860d4e	400 Series Chipset Family On-Package GbE Controller (Corporate/vPro)
+80860d4f	400 Series Chipset Family On-Package GbE Controller (Consumer)
+80860d53	Ethernet Connection (12) I219-LM
+80860d55	Ethernet Connection (12) I219-V
+80860d58	Ethernet Controller XXV710 Intel(R) FPGA Programmable Acceleration Card N3000 for Networking
+80860d9f	Ethernet Controller I225-IT
+80860dc5	Ethernet Connection (23) I219-LM
+80860dc6	Ethernet Connection (23) I219-V
+80860dc7	Ethernet Connection I219-LM
+80860dc8	Ethernet Connection I219-V
+80860dcd	Ethernet Connection C825-X
+80860dd2	Ethernet Network Adapter I710
+80860dd5	Ethernet Adaptive Virtual Function
+80860dda	Ethernet Connection X722 for 10GbE SFP+
+80861000	82542 Gigabit Ethernet Controller (Fiber)
+80861001	82543GC Gigabit Ethernet Controller (Fiber)
+80861002	Pro 100 LAN+Modem 56 Cardbus II
+80861004	82543GC Gigabit Ethernet Controller (Copper)
+80861008	82544EI Gigabit Ethernet Controller (Copper)
+80861009	82544EI Gigabit Ethernet Controller (Fiber)
+8086100a	82540EM Gigabit Ethernet Controller
+8086100c	82544GC Gigabit Ethernet Controller (Copper)
+8086100d	82544GC Gigabit Ethernet Controller (LOM)
+8086100e	82540EM Gigabit Ethernet Controller
+8086100f	82545EM Gigabit Ethernet Controller (Copper)
+80861010	82546EB Gigabit Ethernet Controller (Copper)
+80861011	82545EM Gigabit Ethernet Controller (Fiber)
+80861012	82546EB Gigabit Ethernet Controller (Fiber)
+80861013	82541EI Gigabit Ethernet Controller
+80861014	82541ER Gigabit Ethernet Controller
+80861015	82540EM Gigabit Ethernet Controller (LOM)
+80861016	82540EP Gigabit Ethernet Controller (Mobile)
+80861017	82540EP Gigabit Ethernet Controller
+80861018	82541EI Gigabit Ethernet Controller
+80861019	82547EI Gigabit Ethernet Controller
+8086101a	82547EI Gigabit Ethernet Controller (Mobile)
+8086101d	82546EB Gigabit Ethernet Controller
+8086101e	82540EP Gigabit Ethernet Controller (Mobile)
+8086101f	Ethernet Controller V710 for 5GBASE-T
+80861026	82545GM Gigabit Ethernet Controller
+80861027	82545GM Gigabit Ethernet Controller
+80861028	82545GM Gigabit Ethernet Controller
+80861029	82559 Ethernet Controller
+80861031	82801CAM (ICH3) PRO/100 VE (LOM) Ethernet Controller
+80861032	82801CAM (ICH3) PRO/100 VE Ethernet Controller
+80861033	82801CAM (ICH3) PRO/100 VM (LOM) Ethernet Controller
+80861034	82801CAM (ICH3) PRO/100 VM Ethernet Controller
+80861035	82801CAM (ICH3)/82562EH (LOM) Ethernet Controller
+80861036	82801CAM (ICH3) 82562EH Ethernet Controller
+80861037	82801CAM (ICH3) Chipset Ethernet Controller
+80861038	82801CAM (ICH3) PRO/100 VM (KM) Ethernet Controller
+80861039	82801DB PRO/100 VE (LOM) Ethernet Controller
+8086103a	82801DB PRO/100 VE (CNR) Ethernet Controller
+8086103b	82801DB PRO/100 VM (LOM) Ethernet Controller
+8086103c	82801DB PRO/100 VM (CNR) Ethernet Controller
+8086103d	82801DB PRO/100 VE (MOB) Ethernet Controller
+8086103e	82801DB PRO/100 VM (MOB) Ethernet Controller
+80861043	PRO/Wireless LAN 2100 3B Mini PCI Adapter
+80861048	82597EX 10GbE Ethernet Controller
+80861049	82566MM Gigabit Network Connection
+8086104a	82566DM Gigabit Network Connection
+8086104b	82566DC Gigabit Network Connection
+8086104c	82562V 10/100 Network Connection
+8086104d	82566MC Gigabit Network Connection
+8086104e	Ethernet Controller X710 for 10 Gigabit SFP+
+8086104f	Ethernet Controller X710 for 10 Gigabit backplane
+80861050	82562EZ 10/100 Ethernet Controller
+80861051	82801EB/ER (ICH5/ICH5R) integrated LAN Controller
+80861052	PRO/100 VM Network Connection
+80861053	PRO/100 VM Network Connection
+80861054	PRO/100 VE Network Connection
+80861055	PRO/100 VM Network Connection
+80861056	PRO/100 VE Network Connection
+80861057	PRO/100 VE Network Connection
+80861059	82551QM Ethernet Controller
+8086105b	82546GB Gigabit Ethernet Controller (Copper)
+8086105e	82571EB/82571GB Gigabit Ethernet Controller D0/D1 (copper applications)
+8086105f	82571EB Gigabit Ethernet Controller
+80861060	82571EB Gigabit Ethernet Controller
+80861064	82562ET/EZ/GT/GZ - PRO/100 VE (LOM) Ethernet Controller
+80861065	82562ET/EZ/GT/GZ - PRO/100 VE Ethernet Controller
+80861066	82562 EM/EX/GX - PRO/100 VM (LOM) Ethernet Controller
+80861067	82562 EM/EX/GX - PRO/100 VM Ethernet Controller
+80861068	82562ET/EZ/GT/GZ - PRO/100 VE (LOM) Ethernet Controller Mobile
+80861069	82562EM/EX/GX - PRO/100 VM (LOM) Ethernet Controller Mobile
+8086106a	82562G - PRO/100 VE (LOM) Ethernet Controller
+8086106b	82562G - PRO/100 VE Ethernet Controller Mobile
+80861075	82547GI Gigabit Ethernet Controller
+80861076	82541GI Gigabit Ethernet Controller
+80861077	82541GI Gigabit Ethernet Controller
+80861078	82541ER Gigabit Ethernet Controller
+80861079	82546GB Gigabit Ethernet Controller
+8086107a	82546GB Gigabit Ethernet Controller
+8086107b	82546GB Gigabit Ethernet Controller
+8086107c	82541PI Gigabit Ethernet Controller
+8086107d	82572EI Gigabit Ethernet Controller (Copper)
+8086107e	82572EI Gigabit Ethernet Controller (Fiber)
+8086107f	82572EI Gigabit Ethernet Controller
+80861081	631xESB/632xESB LAN Controller Copper
+80861082	631xESB/632xESB LAN Controller fiber
+80861083	631xESB/632xESB LAN Controller SERDES
+8086108a	82546GB Gigabit Ethernet Controller
+8086108b	82573V Gigabit Ethernet Controller (Copper)
+8086108c	82573E Gigabit Ethernet Controller (Copper)
+80861091	PRO/100 VM Network Connection
+80861092	PRO/100 VE Network Connection
+80861093	PRO/100 VM Network Connection
+80861094	PRO/100 VE Network Connection
+80861095	PRO/100 VE Network Connection
+80861096	80003ES2LAN Gigabit Ethernet Controller (Copper)
+80861097	631xESB/632xESB DPT LAN Controller (Fiber)
+80861098	80003ES2LAN Gigabit Ethernet Controller (Serdes)
+80861099	82546GB Gigabit Ethernet Controller (Copper)
+8086109a	82573L Gigabit Ethernet Controller
+8086109e	82597EX 10GbE Ethernet Controller
+808610a4	82571EB Gigabit Ethernet Controller
+808610a5	82571EB Gigabit Ethernet Controller (Fiber)
+808610a6	82599EB 10-Gigabit Dummy Function
+808610a7	82575EB Gigabit Network Connection
+808610a9	82575EB Gigabit Backplane Connection
+808610b0	82573L PRO/1000 PL Network Connection
+808610b2	82573V PRO/1000 PM Network Connection
+808610b3	82573E PRO/1000 PM Network Connection
+808610b4	82573L PRO/1000 PL Network Connection
+808610b5	82546GB Gigabit Ethernet Controller (Copper)
+808610b6	82598 10GbE PCI-Express Ethernet Controller
+808610b9	82572EI Gigabit Ethernet Controller (Copper)
+808610ba	80003ES2LAN Gigabit Ethernet Controller (Copper)
+808610bb	80003ES2LAN Gigabit Ethernet Controller (Serdes)
+808610bc	82571EB/82571GB Gigabit Ethernet Controller (Copper)
+808610bd	82566DM-2 Gigabit Network Connection
+808610bf	82567LF Gigabit Network Connection
+808610c0	82562V-2 10/100 Network Connection
+808610c2	82562G-2 10/100 Network Connection
+808610c3	82562GT-2 10/100 Network Connection
+808610c4	82562GT 10/100 Network Connection
+808610c5	82562G 10/100 Network Connection
+808610c6	82598EB 10-Gigabit AF Dual Port Network Connection
+808610c7	82598EB 10-Gigabit AF Network Connection
+808610c8	82598EB 10-Gigabit AT Network Connection
+808610c9	82576 Gigabit Network Connection
+808610cb	82567V Gigabit Network Connection
+808610cc	82567LM-2 Gigabit Network Connection
+808610cd	82567LF-2 Gigabit Network Connection
+808610ce	82567V-2 Gigabit Network Connection
+808610d3	82574L Gigabit Network Connection
+808610d5	82571PT Gigabit PT Quad Port Server ExpressModule
+808610d6	82575GB Gigabit Network Connection
+808610d8	82599EB 10 Gigabit Unprogrammed
+808610d9	82571EB Dual Port Gigabit Mezzanine Adapter
+808610da	82571EB Quad Port Gigabit Mezzanine Adapter
+808610db	82598EB 10-Gigabit Dual Port Network Connection
+808610dd	82598EB 10-Gigabit AT CX4 Network Connection
+808610de	82567LM-3 Gigabit Network Connection
+808610df	82567LF-3 Gigabit Network Connection
+808610e1	82598EB 10-Gigabit AF Dual Port Network Connection
+808610e2	82575GB Gigabit Network Connection
+808610e5	82567LM-4 Gigabit Network Connection
+808610e6	82576 Gigabit Network Connection
+808610e7	82576 Gigabit Network Connection
+808610e8	82576 Gigabit Network Connection
+808610ea	82577LM Gigabit Network Connection
+808610eb	82577LC Gigabit Network Connection
+808610ec	82598EB 10-Gigabit AT CX4 Network Connection
+808610ed	82599 Ethernet Controller Virtual Function
+808610ef	82578DM Gigabit Network Connection
+808610f0	82578DC Gigabit Network Connection
+808610f1	82598EB 10-Gigabit AF Dual Port Network Connection
+808610f4	82598EB 10-Gigabit AF Network Connection
+808610f5	82567LM Gigabit Network Connection
+808610f6	82574L Gigabit Network Connection
+808610f7	10 Gigabit BR KX4 Dual Port Network Connection
+808610f8	82599 10 Gigabit Dual Port Backplane Connection
+808610f9	82599 10 Gigabit Dual Port Network Connection
+808610fb	82599ES 10-Gigabit SFI/SFP+ Network Connection
+808610fc	82599 10 Gigabit Dual Port Network Connection
+808610fe	82552 10/100 Network Connection
+80861200	IXP1200 Network Processor
+80861209	8255xER/82551IT Fast Ethernet Controller
+80861229	82557/8/9/0/1 Ethernet Pro 100
+80861248	Ethernet Controller E835-CC for backplane
+80861249	Ethernet Controller E835-CC for QSFP
+8086124a	Ethernet Controller E835-CC for SFP
+8086124c	Ethernet Connection E823-L for backplane
+8086124d	Ethernet Connection E823-L for SFP
+8086124e	Ethernet Connection E823-L/X557-AT 10GBASE-T
+8086124f	Ethernet Connection E823-L 1GbE
+80861256	Ethernet Controller E830(E835)-CC/X557-AT 10GBASE-T
+8086125b	Ethernet Controller I226-LM
+8086125c	Ethernet Controller I226-V
+8086125d	Ethernet Controller I226-IT
+80861261	Ethernet Controller E835-C for backplane
+80861262	Ethernet Controller E835-C for QSFP
+80861263	Ethernet Controller E835-C for SFP
+80861265	Ethernet Controller E835-L for backplane
+80861266	Ethernet Controller E835-L for QSFP
+80861267	Ethernet Controller E835-L for SFP
+808612d1	Ethernet Controller E830-CC for backplane
+808612d2	Ethernet Controller E830-CC for QSFP
+808612d3	Ethernet Controller E830-CC for SFP
+808612d4	Ethernet Controller E830-CC for SFP-DD
+808612d5	Ethernet Controller E830-C for backplane
+808612d8	Ethernet Controller E830-C for QSFP
+808612da	Ethernet Controller E830-C for SFP
+808612dc	Ethernet Controller E830-L for backplane
+808612dd	Ethernet Controller E830-L for QSFP
+808612de	Ethernet Controller E830-L for SFP
+80861501	82567V-3 Gigabit Network Connection
+80861502	82579LM Gigabit Network Connection (Lewisville)
+80861503	82579V Gigabit Network Connection
+80861507	Ethernet Express Module X520-P2
+80861508	82598EB Gigabit BX Network Connection
+80861509	82580 Gigabit Network Connection
+8086150a	82576NS Gigabit Network Connection
+8086150b	82598EB 10-Gigabit AT2 Server Adapter
+8086150c	82583V Gigabit Network Connection
+8086150d	82576 Gigabit Backplane Connection
+8086150e	82580 Gigabit Network Connection
+8086150f	82580 Gigabit Fiber Network Connection
+80861510	82580 Gigabit Backplane Connection
+80861511	82580 Gigabit SFP Connection
+80861514	Ethernet X520 10GbE Dual Port KX4 Mezz
+80861515	X540 Ethernet Controller Virtual Function
+80861516	82580 Gigabit Network Connection
+80861517	82599ES 10 Gigabit Network Connection
+80861518	82576NS SerDes Gigabit Network Connection
+8086151c	82599 10 Gigabit TN Network Connection
+8086151d	Ethernet Connection E823-L for QSFP
+80861520	I350 Ethernet Controller Virtual Function
+80861521	I350 Gigabit Network Connection
+80861522	I350 Gigabit Fiber Network Connection
+80861523	I350 Gigabit Backplane Connection
+80861524	I350 Gigabit Connection
+80861525	82567V-4 Gigabit Network Connection
+80861526	82576 Gigabit Network Connection
+80861527	82580 Gigabit Fiber Network Connection
+80861528	Ethernet Controller 10-Gigabit X540-AT2
+80861529	82599 10 Gigabit Dual Port Network Connection with FCoE
+8086152a	82599 10 Gigabit Dual Port Backplane Connection with FCoE
+80861531	I210 Gigabit Unprogrammed
+80861533	I210 Gigabit Network Connection
+80861536	I210 Gigabit Fiber Network Connection
+80861537	I210 Gigabit Backplane Connection
+80861538	I210 Gigabit Network Connection
+80861539	I211 Gigabit Network Connection
+8086153a	Ethernet Connection I217-LM
+8086153b	Ethernet Connection I217-V
+8086154a	Ethernet Server Adapter X520-4
+8086154c	Ethernet Virtual Function 700 Series
+8086154d	Ethernet 10G 2P X520 Adapter
+80861557	82599 10 Gigabit Network Connection
+80861558	Ethernet Converged Network Adapter X520-Q1
+80861559	Ethernet Connection I218-V
+8086155a	Ethernet Connection I218-LM
+8086155c	Ethernet Server Bypass Adapter
+8086155d	Ethernet Server Bypass Adapter
+80861560	Ethernet Controller X540
+80861563	Ethernet Controller X550
+8086156f	Ethernet Connection I219-LM
+80861570	Ethernet Connection I219-V
+80861571	Ethernet Virtual Function 700 Series
+80861572	Ethernet Controller X710 for 10GbE SFP+
+80861574	Ethernet Controller XL710 Emulation
+8086157b	I210 Gigabit Network Connection
+8086157c	I210 Gigabit Backplane Connection
+80861580	Ethernet Controller XL710 for 40GbE backplane
+80861581	Ethernet Controller X710 for 10GbE backplane
+80861583	Ethernet Controller XL710 for 40GbE QSFP+
+80861584	Ethernet Controller XL710 for 40GbE QSFP+
+80861585	Ethernet Controller X710 for 10GbE QSFP+
+80861586	Ethernet Controller X710 for 10GBASE-T
+80861587	Ethernet Controller XL710 for 20GbE backplane
+80861588	Ethernet Controller XL710 for 20GbE backplane
+80861589	Ethernet Controller X710/X557-AT 10GBASE-T
+8086158a	Ethernet Controller XXV710 for 25GbE backplane
+8086158b	Ethernet Controller XXV710 for 25GbE SFP28
+80861590	Ethernet Connection E810-C
+80861591	Ethernet Controller E810-C for backplane
+80861592	Ethernet Controller E810-C for QSFP
+80861593	Ethernet Controller E810-C for SFP
+80861594	Ethernet Controller E810-C/X557-AT 10GBASE-T
+80861595	Ethernet Controller E810-C 1GbE
+80861598	Ethernet Connection E810-XXV
+80861599	Ethernet Controller E810-XXV for backplane
+8086159a	Ethernet Controller E810-XXV for QSFP
+8086159b	Ethernet Controller E810-XXV for SFP
+8086159c	Ethernet Controller E810-XXV/X557-AT 10GBASE-T
+8086159d	Ethernet Controller E810-XXV 1GbE
+808615a0	Ethernet Connection (2) I218-LM
+808615a1	Ethernet Connection (2) I218-V
+808615a2	Ethernet Connection (3) I218-LM
+808615a3	Ethernet Connection (3) I218-V
+808615a4	Ethernet Switch FM10000 Host Interface
+808615a5	Ethernet Switch FM10000 Host Virtual Interface
+808615a8	Ethernet Connection X552 Virtual Function
+808615aa	Ethernet Connection X552 10 GbE Backplane
+808615ab	Ethernet Connection X552 10 GbE Backplane
+808615ac	Ethernet Connection X552 10 GbE SFP+
+808615ad	Ethernet Connection X552/X557-AT 10GBASE-T
+808615ae	Ethernet Connection X552 1000BASE-T
+808615b0	Ethernet Connection X552 Backplane
+808615b7	Ethernet Connection (2) I219-LM
+808615b8	Ethernet Connection (2) I219-V
+808615b9	Ethernet Connection (3) I219-LM
+808615bb	Ethernet Connection (7) I219-LM
+808615bc	Ethernet Connection (7) I219-V
+808615bd	Ethernet Connection (6) I219-LM
+808615be	Ethernet Connection (6) I219-V
+808615c2	Ethernet Connection X553 Backplane
+808615c3	Ethernet Connection X553 Backplane
+808615c4	Ethernet Connection X553 10 GbE SFP+
+808615c6	Ethernet Connection X553 1GbE
+808615c7	Ethernet Connection X553 1GbE
+808615c8	Ethernet Connection X553/X557-AT 10GBASE-T
+808615ce	Ethernet Connection X553 10 GbE SFP+
+808615d0	Ethernet SDI Adapter
+808615d1	Ethernet Controller 10G X550T
+808615d5	Ethernet SDI Adapter FM10420-25GbE-DA2
+808615d6	Ethernet Connection (5) I219-V
+808615d7	Ethernet Connection (4) I219-LM
+808615d8	Ethernet Connection (4) I219-V
+808615df	Ethernet Connection (8) I219-LM
+808615e0	Ethernet Connection (8) I219-V
+808615e1	Ethernet Connection (9) I219-LM
+808615e2	Ethernet Connection (9) I219-V
+808615e3	Ethernet Connection (5) I219-LM
+808615e4	Ethernet Connection X553 1GbE
+808615e5	Ethernet Connection X553 1GbE
+808615f2	Ethernet Controller I225-LM
+808615f3	Ethernet Controller I225-V
+808615f4	Ethernet Connection (15) I219-LM
+808615f5	Ethernet Connection (15) I219-V
+808615f6	I210 Gigabit Ethernet Connection
+808615f9	500 Series Chipset Family GbE Controller (Corporate/vPro)
+808615fa	500 Series Chipset Family GbE Controller (Consumer)
+808615fb	Ethernet Connection (13) I219-LM
+808615fc	Ethernet Connection (13) I219-V
+808615ff	Ethernet Controller X710 for 10GBASE-T
+80861889	Ethernet Adaptive Virtual Function
+8086188a	Ethernet Connection E823-C for backplane
+8086188b	Ethernet Connection E823-C for QSFP
+8086188c	Ethernet Connection E823-C for SFP
+8086188d	Ethernet Connection E823-C/X557-AT 10GBASE-T
+8086188e	Ethernet Connection E823-C 1GbE
+80861890	Ethernet Connection E822-C for backplane
+80861891	Ethernet Connection E822-C for QSFP
+80861892	Ethernet Connection E822-C for SFP
+80861893	Ethernet Connection E822-C/X557-AT 10GBASE-T
+80861894	Ethernet Connection E822-C 1GbE
+80861897	Ethernet Connection E822-L for backplane
+80861898	Ethernet Connection E822-L for SFP
+80861899	Ethernet Connection E822-L/X557-AT 10GBASE-T
+8086189a	Ethernet Connection E822-L 1GbE
+808619d1	Atom Processor C3000 Series Integrated LAN Root Port #0
+808619d2	Atom Processor C3000 Series Integrated LAN Root Port #1
+80861a1c	Ethernet Connection (17) I219-LM
+80861a1d	Ethernet Connection (17) I219-V
+80861a1e	Ethernet Connection (16) I219-LM
+80861a1f	Ethernet Connection (16) I219-V
+80861a48	82597EX 10GbE Ethernet Controller
+80861b48	82597EX 10GbE Ethernet Controller
+80861c33	6 Series/C200 Series Chipset Family LAN Controller
+80861d33	C600/X79 series chipset LAN Controller
+80861e33	7 Series/C210 Series Chipset Family LAN Controller
+80861f40	Ethernet Connection I354 1.0 GbE Backplane
+80861f41	Ethernet Connection I354
+80861f42	Atom processor C2000 GbE
+80861f44	Atom processor C2000 GbE Virtual Function
+80861f45	Ethernet Connection I354 2.5 GbE Backplane
+80862449	82801BA/BAM/CA/CAM Ethernet Controller
+80862459	82801E Ethernet Controller 0
+8086245d	82801E Ethernet Controller 1
+808624f3	Wireless 8260
+808624f4	Wireless 8260
+808624fb	Dual Band Wireless-AC 3168NGW [Stone Peak]
+808624fd	Wireless 8265 / 8275
+80862526	Wi-Fi 5(802.11ac) Wireless-AC 9x6x [Thunder Peak]
+80862560	82845G/GL[Brookdale-G]/GE/PE DRAM Controller/Host-Hub Interface
+80862561	82845G/GL[Brookdale-G]/GE/PE Host-to-AGP Bridge
+80862562	82845G/GL[Brookdale-G]/GE Chipset Integrated Graphics Device
+80862570	82865G/PE/P DRAM Controller/Host-Hub Interface
+80862571	82865G/PE/P AGP Bridge
+80862572	82865G Integrated Graphics Controller
+80862573	82865G/PE/P PCI to CSA Bridge
+80862576	82865G/PE/P Processor to I/O Memory Interface
+80862580	82915G/P/GV/GL/PL/910GL Memory Controller Hub
+80862581	82915G/P/GV/GL/PL/910GL PCI Express Root Port
+80862582	82915G/GV/910GL Integrated Graphics Controller
+80862590	Mobile 915GM/PM/GMS/910GML Express Processor to DRAM Controller
+80862592	Mobile 915GM/GMS/910GML Express Graphics Controller
+8086266c	82801FB/FBM/FR/FW/FRW (ICH6 Family) LAN Controller
+80862723	Wi-Fi 6 AX200
+80862725	Wi-Fi 6E(802.11ax) AX210/AX1675* 2x2 [Typhoon Peak]
+8086272b	Wi-Fi 7(802.11be) AX1775*/AX1790*/BE20*/BE401/BE1750* 2x2
+80862770	82945G/GZ/P/PL Memory Controller Hub
+80862771	82945G/GZ/P/PL PCI Express Root Port
+80862772	82945G/GZ Integrated Graphics Controller
+80862776	82945G/GZ Integrated Graphics Controller
+80862780	82915G/GV/GL/910GL [Grantsdale] Graphics Device
+80862782	82915G Integrated Graphics Controller
+80862792	Mobile 915GM/GMS/910GML Express Graphics Controller
+808627dc	NM10/ICH7 Family LAN Controller
+808627dd	82801G (ICH7 Family) AC'97 Modem Controller
+808627de	82801G (ICH7 Family) AC'97 Audio Controller
+808627df	82801G (ICH7 Family) IDE Controller
+8086294c	82566DC-2 Gigabit Network Connection
+80862e6e	CE Media Processor Gigabit Ethernet Controller
+80863101	Killer E3100X 2.5 Gigabit Ethernet Controller
+80863102	Ethernet Controller I226-K
+80863165	Wireless 3165
+80863166	Dual Band Wireless-AC 3165 Plus Bluetooth
+808631dc	Gemini Lake PCH CNVi WiFi
+808634f0	Ice Lake-LP PCH CNVi WiFi
+808637cc	Ethernet Connection X722
+808637cd	Ethernet Virtual Function 700 Series
+808637ce	Ethernet Connection X722 for 10GbE backplane
+808637cf	Ethernet Connection X722 for 10GbE QSFP+
+808637d0	Ethernet Connection X722 for 10GbE SFP+
+808637d1	Ethernet Connection X722 for 1GbE
+808637d2	Ethernet Connection X722 for 10GBASE-T
+808637d3	Ethernet Connection X722 for 10GbE SFP+
+808637d4	Ethernet Connection X722 for 10GbE QSFP+
+80863a4c	82801JI (ICH10 Family) Gigabit Ethernet Controller
+80863a7c	82801JD/DO (ICH10 Family) Gigabit Ethernet Controller
+80863b41	5 Series/3400 Series Chipset LAN Controller
+80864220	PRO/Wireless 2200BG [Calexico2] Network Connection
+80864222	PRO/Wireless 3945ABG [Golan] Network Connection
+80864223	PRO/Wireless 2915ABG [Calexico2] Network Connection
+80864224	PRO/Wireless 2915ABG [Calexico2] Network Connection
+80864227	PRO/Wireless 3945ABG [Golan] Network Connection
+80864229	PRO/Wireless 4965 AG or AGN [Kedron] Network Connection
+80864230	PRO/Wireless 4965 AG or AGN [Kedron] Network Connection
+80864232	WiFi Link 5100
+80864235	Ultimate N WiFi Link 5300
+80864236	Ultimate N WiFi Link 5300
+80864237	PRO/Wireless 5100 AGN [Shiloh] Network Connection
+8086423a	PRO/Wireless 5350 AGN [Echo Peak] Network Connection
+8086423b	PRO/Wireless 5350 AGN [Echo Peak] Network Connection
+8086423c	WiMAX/WiFi Link 5150
+8086423d	WiMAX/WiFi Link 5150
+808643f0	500 Series Chipset Family CNVi Wi-Fi
+808643f1	500 Series Chipset Family CNVi Wi-Fi
+808643f2	500 Series Chipset Family CNVi Wi-Fi
+808643f3	500 Series Chipset Family CNVi Wi-Fi
+80864bc1	Elkhart Lake Controller Area Network (CAN) interface #0
+80864bc2	Elkhart Lake Controller Area Network (CAN) interface #1
+80864df0	Jasper Lake PCH CNVi WiFi
+80864e11	Gaussian Mixture Model and Neural Network Accelerator (GNA)
+80865039	EP80579 Controller Area Network (CAN) interface #1
+8086503a	EP80579 Controller Area Network (CAN) interface #2
+80865040	EP80579 Integrated Processor Gigabit Ethernet MAC
+80865041	EP80579 Integrated Processor with QuickAssist Gigabit Ethernet MAC
+80865044	EP80579 Integrated Processor Gigabit Ethernet MAC
+80865045	EP80579 Integrated Processor with QuickAssist Gigabit Ethernet MAC
+80865048	EP80579 Integrated Processor Gigabit Ethernet MAC
+80865049	EP80579 Integrated Processor with QuickAssist Gigabit Ethernet MAC
+808651f0	Alder Lake-P PCH CNVi WiFi
+808651f1	Raptor Lake PCH CNVi WiFi
+80865201	EtherExpress PRO/100 Intelligent Server Fast Ethernet Controller
+808654f0	Alder Lake-N PCH CNVi WiFi
+808654f1	Alder Lake-N PCH CNVi WiFi
+808654f2	Alder Lake-N PCH CNVi WiFi
+808654f3	Alder Lake-N PCH CNVi WiFi
+80865502	Ethernet Controller (2) I225-LMvP
+80865503	Ethernet Controller I226-LMvP
+8086550a	Ethernet Connection (18) I219-LM
+8086550b	Ethernet Connection (18) I219-LM
+8086550c	800 Series Chipset Family GbE Controller (Corporate/vPro)
+8086550d	800 Series Chipset Family GbE Controller (Consumer)
+8086550e	Ethernet Connection (20) I219-LM
+8086550f	Ethernet Connection (20) I219-V
+80865510	Ethernet Connection (21) I219-LM
+80865511	Ethernet Connection (21) I219-V
+80865780	JHL9580 Thunderbolt 5 80/120G Bridge [Barlow Ridge Host 80G 2023]
+80865781	JHL9580 Thunderbolt 5 80/120G NHI [Barlow Ridge Host 80G 2023]
+80865782	JHL9580 Thunderbolt 5 80/120G USB Controller [Barlow Ridge Host 80G 2023]
+80865783	JHL9540 Thunderbolt 4 Bridge [Barlow Ridge Host 40G 2023]
+80865784	JHL9540 Thunderbolt 4 NHI [Barlow Ridge Host 40G 2023]
+80865785	JHL9540 Thunderbolt 4 USB Controller [Barlow Ridge Host 40G 2023]
+80865786	JHL9480 Thunderbolt 5 80/120G Bridge [Barlow Ridge Hub 80G 2023]
+80865787	JHL9480 Thunderbolt 5 80/120G USB Controller [Barlow Ridge Hub 80G 2023]
+8086579c	Ethernet Connection E825-C for backplane
+8086579d	Ethernet Connection E825-C for QSFP
+8086579e	Ethernet Connection E825-C for SFP
+8086579f	Ethernet Connection E825-C 10GbE
+808657a0	Ethernet Connection (24) I219-LM
+808657a1	Ethernet Connection (24) I219-V
+808657a4	JHL9440 Thunderbolt 4 Bridge [Barlow Ridge Hub 40G 2023]
+808657a5	JHL9440 Thunderbolt 4 USB Controller [Barlow Ridge Hub 40G 2023]
+808657ac	Ethernet Controller E610
+808657ad	Ethernet Controller E610 Virtual Function
+808657ae	Ethernet Controller E610 Backplane
+808657af	Ethernet Controller E610 SFP
+808657b0	Ethernet Controller E610-XT/E610-XT2 10GBASE-T
+808657b1	Ethernet Controller E610-AT2 1000BASE-T
+808657b2	Ethernet Controller E610 SGMII
+808657b3	Ethernet Connection (25) I219-LM
+808657b4	Ethernet Connection (25) I219-V
+808657b5	Ethernet Connection (26) I219-LM
+808657b6	Ethernet Connection (26) I219-V
+808657b7	Ethernet Connection (27) I219-LM
+808657b8	Ethernet Connection (27) I219-V
+808657b9	Ethernet Connection (29) I219-LM
+808657ba	Ethernet Connection (29) I219-V
+80867740	Arrow Lake CNVi WiFi
+8086774c	Core Ultra 200H/200V Series Processors Gaussian & Neural-Network Accelerator (GNA)
+80867a70	700 Series Chipset Family CNVi Wi-Fi
+80867a71	700 Series Chipset Family CNVi Wi-Fi
+80867a72	700 Series Chipset Family CNVi Wi-Fi
+80867a73	700 Series Chipset Family CNVi Wi-Fi
+80867af0	600 Series Chipset Family CNVi Wi-Fi
+80867af1	600 Series Chipset Family CNVi Wi-Fi
+80867af2	600 Series Chipset Family CNVi Wi-Fi
+80867af3	600 Series Chipset Family CNVi Wi-Fi
+80867e40	Meteor Lake PCH CNVi WiFi
+80867e4c	Meteor Lake-P Gaussian & Neural-Network Accelerator
+80867f70	800 Series Chipset Family CNVi Wi-Fi
+80868500	IXP4XX Network Processor (IXP420/421/422/425/IXC1100)
+80868802	Platform Controller Hub EG20T Gigabit Ethernet Controller
+80868818	Platform Controller Hub EG20T Controller Area Network (CAN) Controller
+80868c33	8 Series/C220 Series Chipset Family LAN Controller
+80868cb3	9 Series Chipset Family LAN Controller
+80868d33	C610/X99 series chipset LAN Controller
+80869000	IXP2000 Family Network Processor
+80869001	IXP2400 Network Processor
+80869002	IXP2300 Network Processor
+80869004	IXP2800 Network Processor
+80869df0	Cannon Point-LP CNVi [Wireless-AC]
+8086a0f0	Wi-Fi 6 AX201
+8086a125	100/C230 Series Chipset Family GbE Controller
+8086a2a5	200 Series/Z370 Chipset Family GbE Controller
+8086a370	300/C240 Series Chipset Family CNVi Wi-Fi
+8086a371	300/C240 Series Chipset Family CNVi Wi-Fi
+8086a372	300/C240 Series Chipset Family CNVi Wi-Fi
+8086a373	300/C240 Series Chipset Family CNVi Wi-Fi
+8086a840	BE200 Series Wi-Fi 7
+8086d340	Core Ultra Processors (Series 4) CNVi Wi-Fi
+8086e340	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e341	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e342	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e343	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e440	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e441	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e442	Core Ultra Processors (Series 3) CNVi Wi-Fi
+8086e443	Core Ultra Processors (Series 3) CNVi Wi-Fi
