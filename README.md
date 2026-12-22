@@ -9,7 +9,7 @@ the update button asks GitHub for the newest release, and another button can fet
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/screenshot-light.png">
-  <img src="docs/screenshot-dark.png" width="560" alt="Port Check: a Thunderbolt network adapter, a phone, a keyboard, a mouse and a monitor, each with its standard and link speed">
+  <img src="docs/screenshot-dark.png" width="560" alt="Port Check: a Thunderbolt network adapter, a USB network adapter, a keyboard, a mouse and a monitor, each with its standard and link speed">
 </picture>
 
 ## What it reads
