@@ -41,18 +41,29 @@ int wmain(void) {
     OK(!r.sumOk);                                             // now the checksum is wrong
     x[19] = 0x03; memset(&r, 0, sizeof r); parseEdid(e, 256, &r); OK(r.frl == 0 && r.tmdsMHz == 600);
     x[2] = 255; memset(&r, 0, sizeof r); parseEdid(e, 256, &r); OK(!r.hdmi);   // nonsense lengths are left alone
+    // DSC: listed by the monitor (HDMI), and in use or not
+    BYTE hf[256] = { 0 };
+    hf[128] = 2; hf[129] = 3; hf[130] = 4 + 12;
+    memcpy(hf + 132, (BYTE[]){ 0x6B, 0xD8, 0x5D, 0xC4, 0x01, 0x78, 0x80, 0x63, 0, 0, 0, 0x8F }, 12);
+    memset(&r, 0, sizeof r); parseEdid(hf, 256, &r); OK(r.frl == 6 && r.dsc);
+    hf[143] = 0x0F; memset(&r, 0, sizeof r); parseEdid(hf, 256, &r); OK(r.frl == 6 && !r.dsc);
+    Item di = { 0 };
+    OK(dscRow(&di, TRUE, TRUE, 1, 25.9) && !dscRow(&di, TRUE, FALSE, 40, 25.9));        // the monitor's word counts
+    OK(dscRow(&di, FALSE, FALSE, 53.1, 25.92) && !dscRow(&di, FALSE, FALSE, 20, 25.92)); // 4K 240 Hz and 1440p 180 Hz on HBR3
+    OK(!dscRow(&di, FALSE, FALSE, 20, 0));
+    OK(dscRow(&di, FALSE, FALSE, 53.1, frlUsable(48)) && !dscRow(&di, FALSE, FALSE, 40.1, frlUsable(48))); // 4K 120 Hz 10-bit fits 48 Gbps
     // Thunderbolt chips: no ID twice, every generation there
     int gens = 0, n = sizeof g_tb / sizeof *g_tb;
     for (int i = 0; i < n; i++) { gens |= 1 << g_tb[i].gen; for (int k = i + 1; k < n; k++) OK(g_tb[i].id != g_tb[k].id); }
     OK(gens == 0x3E);
-    // GitHub's answers (this build is 1.1)
+    // GitHub's answers (this build is 1.2)
     #define REL(tag, dig) "{\"url\":\"x\",\"tag_name\":\"" tag "\",\"assets\":[{\"url\":\"https://api.github.com/repos/misal1337/port-check/releases/assets/7\",\"name\":\"Port.Check.exe\",\"digest\":" dig ",\"browser_download_url\":\"y\"}]}"
     #define SHA "\"sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\""
     OK(readRelease("", 404) == UPD_NONE && readRelease(NULL, 0) == UPD_FAILED && readRelease("{}", 200) == UPD_FAILED);
-    OK(readRelease(REL("v1.1", SHA), 200) == UPD_CURRENT && readRelease(REL("v1.0", SHA), 200) == UPD_CURRENT);
-    OK(readRelease(REL("v1.2", SHA), 200) == UPD_AVAILABLE && !wcscmp(g_updUrl, UPD_API L"/releases/assets/7") && strlen(g_updSha) == 64);
+    OK(readRelease(REL("v1.2", SHA), 200) == UPD_CURRENT && readRelease(REL("v1.1", SHA), 200) == UPD_CURRENT);
+    OK(readRelease(REL("v1.3", SHA), 200) == UPD_AVAILABLE && !wcscmp(g_updUrl, UPD_API L"/releases/assets/7") && strlen(g_updSha) == 64);
     OK(readRelease(REL("v1.10", SHA), 200) == UPD_AVAILABLE && readRelease(REL("v2.0", SHA), 200) == UPD_AVAILABLE);
-    OK(readRelease(REL("v1.2", "null"), 200) == UPD_FAILED);   // no fingerprint: not installed
+    OK(readRelease(REL("v1.3", "null"), 200) == UPD_FAILED);   // no fingerprint: not installed
     // USB Ethernet adapters: no ID twice; names, links and what is said about them
     n = sizeof g_netChip / sizeof *g_netChip;
     for (int i = 0; i < n; i++) for (int k = i + 1; k < n; k++) OK(g_netChip[i].vid != g_netChip[k].vid || g_netChip[i].pid != g_netChip[k].pid);

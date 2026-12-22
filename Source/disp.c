@@ -2,7 +2,8 @@
 //  - Windows (QueryDisplayConfig): the connector, picture mode and colour depth, so the data rate needed
 //  - the monitor's EDID: the HDMI version and speed it supports
 //  - NVIDIA (NVAPI): the live DisplayPort link; for HDMI, the monitor's own status registers (SCDC)
-//  - Intel (Graphics Control Library): the live DisplayPort link and its error counters (DPCD)
+//  - Intel (Graphics Control Library): the live DisplayPort link, its error counters and the DSC switch (DPCD)
+// NVIDIA's driver has no documented way to ask about compression (DSC), so there it is worked out from the numbers.
 // With other graphics the standard is worked out from the picture mode and marked "at least".
 
 typedef struct {
@@ -11,7 +12,8 @@ typedef struct {
     int lanes, maxLanes;
     int dpcd;                                  // 0x14 = 1.4
     int bpc;                                   // as the driver sends it, 0 = not known
-    BOOL dscKnown, dsc;
+    BOOL dscKnown, dsc;                        // compression, as the monitor was told
+    BOOL dscCapKnown, dscCap;                  // whether the monitor can take it
     BOOL scdc; int frl, tmdsHi;                // HDMI: Fixed Rate Link level (0 = TMDS)
     BOOL lockKnown, locked;
     BOOL errKnown; ULONG errors;               // link errors since the last read
@@ -182,6 +184,7 @@ static BOOL intelLink(UINT32 target, Link* l) {
             l->dpcd = caps[0];
             l->from = L"the monitor (DPCD)";
             if (auxRead(outs[k], 0x160, &dsc, 1)) { l->dscKnown = TRUE; l->dsc = dsc & 1; }
+            if (caps[0] >= 0x14 && auxRead(outs[k], 0x060, &dsc, 1)) { l->dscCapKnown = TRUE; l->dscCap = dsc & 1; }
             if (auxRead(outs[k], 0x202, st, 3)) {
                 l->lockKnown = TRUE; l->locked = (st[2] & 1) != 0;
                 for (int n = 0; n < l->lanes && n < 4; n++) if (((st[n / 2] >> (n % 2 * 4)) & 7) != 7) l->locked = FALSE;
@@ -205,7 +208,7 @@ static BOOL readLink(const wchar_t* gdi, UINT32 target, int tech, Link* l) {
 }
 
 // ---------- EDID ----------
-typedef struct { BOOL ok, sumOk, hdmi; int tmdsMHz, frl; wchar_t name[32]; } Edid;
+typedef struct { BOOL ok, sumOk, hdmi, dsc; int tmdsMHz, frl; wchar_t name[32]; } Edid;
 
 static void parseEdid(const BYTE* b, DWORD cb, Edid* e);
 static void readEdid(const wchar_t* monPath, Edid* e) {
@@ -249,6 +252,7 @@ static void parseEdid(const BYTE* b, DWORD cb, Edid* e) {
                 e->hdmi = TRUE;
                 if (len >= 5) e->tmdsMHz = max(e->tmdsMHz, d[4] * 5);
                 if (len >= 7) e->frl = max(e->frl, d[6] >> 4);
+                if (len >= 11 && (d[10] & 0x80)) e->dsc = TRUE;
             }
             i += 1 + len;
         }
@@ -258,6 +262,18 @@ static void parseEdid(const BYTE* b, DWORD cb, Edid* e) {
 // ---------- the scan ----------
 static const wchar_t* dpRateName(double r) {
     return r < 1.7 ? L"RBR" : r < 2.8 ? L"HBR" : r < 5.5 ? L"HBR2" : r < 8.2 ? L"HBR3" : r < 11 ? L"UHBR10" : r < 14 ? L"UHBR13.5" : L"UHBR20";
+}
+
+// What an HDMI Fixed Rate Link has left for the picture: 16 of every 18 bits, less about 2% for error correction.
+static double frlUsable(double gbps) { return gbps * 16 / 18 * 0.98; }
+
+// Display Stream Compression: what the monitor was told, else whether the picture fits the link without it.
+static BOOL dscRow(Item* it, BOOL known, BOOL on, double need, double usable) {
+    if (known) kv(it, L"Compression (DSC)", on ? L"In use" : L"Not in use");
+    else if (need <= 0 || usable <= 0) return FALSE;    // not known: no row
+    else if ((on = need > usable * 1.001)) kv(it, L"Compression (DSC)", L"In use: the picture needs %.1f Gbps and the link carries %.1f", need, usable);
+    else kv(it, L"Compression (DSC)", L"Not needed: the picture fits the link uncompressed");
+    return on;
 }
 
 static void scanDisplays(Scan* out) {
@@ -322,7 +338,7 @@ static void scanDisplays(Scan* out) {
         for (wchar_t* c = gid; *c; c++) if (*c == '#') *c = '\\';
         DEVINST gd;
         if (gid[0] && CM_Locate_DevNodeW(&gd, gid, 0) == CR_SUCCESS) devName(gd, gpu, 128);
-        BOOL nv = StrStrIW(gid, L"VEN_10DE") != NULL;
+        BOOL nv = StrStrIW(gid, L"VEN_10DE") != NULL, amd = StrStrIW(gid, L"VEN_1002") != NULL;
 
         // the picture
         double hz = 0, pix = 0;
@@ -358,7 +374,9 @@ static void scanDisplays(Scan* out) {
             kv(it, L"Standard in use", L"%ls", std);
             if (l.maxRate > 0) kv(it, L"Link can do", L"%d lanes of %.2f Gbps (%ls)", l.maxLanes, l.maxRate, dpRateName(l.maxRate));
             if (l.dpcd) kv(it, L"Monitor reports", L"DisplayPort %d.%d", l.dpcd >> 4, l.dpcd & 15);
-            kv(it, L"Picture data", L"%.1f Gbps of %.1f usable%ls", need, pay, dsc ? L", so compressed (DSC)" : L"");
+            kv(it, L"Picture data", dsc ? L"%.1f Gbps before compression, %.1f usable" : L"%.1f Gbps of %.1f usable", need, pay);
+            dscRow(it, l.dscKnown, l.dsc, need, pay);
+            if (l.dscCapKnown) kv(it, L"Monitor takes DSC", l.dscCap ? L"Yes" : L"No");
             if (l.lockKnown && !l.locked) finding(it, H_BAD, L"The DisplayPort link isn't stable right now. Reseat or replace the cable.");
             if (l.maxLanes && l.lanes < l.maxLanes)
                 finding(it, tech == 18 ? H_NOTE : H_WARN, L"Only %d of %d DisplayPort lanes are in use. A damaged cable or connector does this, and so does a USB-C dock that shares its lanes with USB.", l.lanes, l.maxLanes);
@@ -388,6 +406,13 @@ static void scanDisplays(Scan* out) {
                 else if (e.tmdsMHz) kv(it, L"Monitor supports", L"HDMI 1.4, %.1f Gbps", e.tmdsMHz * 0.03);
             }
             kv(it, L"Picture data", L"%.1f Gbps", need);
+            if (!amd) {                              // AMD's driver gives no live link, so nothing is said about DSC there
+                double most = e.frl && e.frl < 7 ? g_frlGbps[e.frl] : 48;
+                if (live && l.frl > 0) dscRow(it, FALSE, FALSE, need, l.frl < 7 ? frlUsable(g_frlGbps[l.frl]) : 0);
+                else if (mhz > 601) { if (need > frlUsable(most) * 1.001) dscRow(it, FALSE, FALSE, need, frlUsable(most)); }    // else not known: no row
+                else if (mhz > 0) kv(it, L"Compression (DSC)", live ? L"Not in use: this kind of HDMI link has none" : L"Not needed: the picture fits an HDMI 2.0 link");
+                if (e.frl) kv(it, L"Monitor takes DSC", e.dsc ? L"Yes" : L"Not listed");
+            }
             if (live && l.lockKnown && !l.locked) finding(it, H_BAD, L"The monitor reports that the HDMI signal isn't locked. Reseat or replace the cable.");
             if (live && l.frl > 0 && e.frl > l.frl && e.frl < 7)
                 finding(it, H_NOTE, L"The link runs at %ls and the monitor can do %ls. The graphics card may be the limit; if not, use an Ultra High Speed HDMI cable.", g_frlName[min(l.frl, 6)], g_frlName[e.frl]);

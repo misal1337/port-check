@@ -218,17 +218,45 @@ static void iconButton(int id, int g, float x, float y, const wchar_t* tip, BOOL
 }
 static Col healthCol(int h) { return h == H_BAD ? P.bad : h == H_WARN ? P.warn : h == H_NOTE ? P.accent : P.good; }
 
-static void logo(float x, float y, float s) {          // the app icon's art: a USB plug glyph on a blue tile
-    ID2D1LinearGradientBrush* gb = NULL;
-    ID2D1GradientStopCollection* sc = NULL;
-    D2D1_GRADIENT_STOP st[2] = { { 0, { 0x2f / 255.f, 0x8c / 255.f, 1, 1 } }, { 1, { 0, 0x62 / 255.f, 0xd6 / 255.f, 1 } } };
-    RT->lpVtbl->CreateGradientStopCollection(RT, st, 2, D2D1_GAMMA_2_2, D2D1_EXTEND_MODE_CLAMP, &sc);
-    D2D1_LINEAR_GRADIENT_BRUSH_PROPERTIES lp = { { x, y }, { x, y + s } };
-    if (sc) RT->lpVtbl->CreateLinearGradientBrush(RT, &lp, NULL, sc, &gb);
-    D2D1_ROUNDED_RECT r = { { x, y, x + s, y + s }, s * .22f, s * .22f };
-    if (gb) RT->lpVtbl->FillRoundedRectangle(RT, &r, (ID2D1Brush*)gb);
-    RELEASE(gb); RELEASE(sc);
-    glyph(0xE88E, F_LOGO, x + s / 2, y + s / 2, gray(255, 1));
+// The app's own icon, its tile s wide at x, y (the tile is 467/512 of the picture).
+static void logo(float x, float y, float s) {
+    static const int sizes[] = { 32, 40, 48, 64, 96, 128, 256 };       // frames in app.ico
+    static UINT32 px[256 * 256];
+    static int have;
+    float full = s * 512 / 467;
+    int n = 256;
+    for (int i = 6; i >= 0; i--) if (sizes[i] >= full - 1.5f) n = sizes[i];
+    if (have != n) {
+        HICON ic = (HICON)LoadImageW(GetModuleHandleW(NULL), MAKEINTRESOURCEW(1), IMAGE_ICON, n, n, 0);
+        ICONINFO ii = { 0 };
+        if (!ic) return;
+        if (GetIconInfo(ic, &ii)) {
+            BITMAPINFO bi = { 0 };
+            bi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);
+            bi.bmiHeader.biWidth = n; bi.bmiHeader.biHeight = -n;
+            bi.bmiHeader.biPlanes = 1; bi.bmiHeader.biBitCount = 32;
+            HDC dc = GetDC(NULL);
+            if (GetDIBits(dc, ii.hbmColor, 0, n, px, &bi, DIB_RGB_COLORS) == n) {
+                have = n;
+                for (int i = 0; i < n * n; i++) {                      // premultiplied, as Direct2D wants it
+                    UINT32 c = px[i], a = c >> 24;
+                    px[i] = a << 24 | (c >> 16 & 255) * a / 255 << 16 | (c >> 8 & 255) * a / 255 << 8 | (c & 255) * a / 255;
+                }
+            }
+            ReleaseDC(NULL, dc);
+            DeleteObject(ii.hbmColor); DeleteObject(ii.hbmMask);
+        }
+        DestroyIcon(ic);
+        if (have != n) return;
+    }
+    ID2D1Bitmap* b = NULL;
+    D2D1_SIZE_U sz = { n, n };
+    D2D1_BITMAP_PROPERTIES bp = { { DXGI_FORMAT_B8G8R8A8_UNORM, D2D1_ALPHA_MODE_PREMULTIPLIED }, 96, 96 };
+    if (FAILED(RT->lpVtbl->CreateBitmap(RT, sz, px, n * 4, &bp, &b))) return;
+    float m = (full - s) / 2;
+    D2D1_RECT_F to = { x - m, y - m, x - m + full, y - m + full };
+    RT->lpVtbl->DrawBitmap(RT, b, &to, 1, D2D1_BITMAP_INTERPOLATION_MODE_LINEAR, NULL);
+    RELEASE(b);
 }
 
 // ---------- the list ----------

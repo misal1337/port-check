@@ -6,7 +6,7 @@ static Col hexc(unsigned v, float a) { Col c = { (v >> 16 & 255) / 255.f, (v >> 
 static Col gray(int v, float a) { Col c = { v / 255.f, v / 255.f, v / 255.f, a }; return c; }
 static Col fade(Col c, float a) { c.a *= a; return c; }
 
-enum { F_BODY, F_BODYB, F_SMALL, F_SMALLB, F_TITLE, F_ICON, F_ICONS, F_ICONL, F_LOGO, F_COUNT };
+enum { F_BODY, F_BODYB, F_SMALL, F_SMALLB, F_TITLE, F_ICON, F_ICONS, F_ICONL, F_COUNT };
 enum { T_CENTER = 1, T_RIGHT = 2, T_VC = 4, T_WRAP = 8, T_ELL = 16 };
 
 static struct {
@@ -49,7 +49,7 @@ static const wchar_t* family(const wchar_t* want, const wchar_t* fallback) {
     return f ? want : fallback;
 }
 static void gScale(float s) {
-    static const struct { float px; int wt, icon; } F[F_COUNT] = { { 14, 400, 0 }, { 14, 600, 0 }, { 12, 400, 0 }, { 12, 600, 0 }, { 20, 600, 0 }, { 16, 400, 1 }, { 10, 400, 1 }, { 22, 400, 1 }, { 18, 400, 1 } };
+    static const struct { float px; int wt, icon; } F[F_COUNT] = { { 14, 400, 0 }, { 14, 600, 0 }, { 12, 400, 0 }, { 12, 600, 0 }, { 20, 600, 0 }, { 16, 400, 1 }, { 10, 400, 1 }, { 22, 400, 1 } };
     const wchar_t* tx = family(L"Segoe UI Variable Text", L"Segoe UI");
     const wchar_t* ic = family(L"Segoe Fluent Icons", L"Segoe MDL2 Assets");
     G.s = s;

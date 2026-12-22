@@ -1,4 +1,4 @@
-# Port Check v1.1
+# Port Check v1.2
 
 Shows what is plugged into a Windows PC over USB, Thunderbolt, USB4, DisplayPort and HDMI: the standard and speed
 each link really runs at, what it could do, and whether the cable looks bad. One small exe, no installation, no
@@ -9,7 +9,7 @@ the update button asks GitHub for the newest release, and another button can fet
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/screenshot-light.png">
-  <img src="docs/screenshot-dark.png" width="560" alt="Port Check: a Thunderbolt network adapter, a USB network adapter, a keyboard, a mouse and a monitor, each with its standard and link speed">
+  <img src="docs/screenshot-dark.png" width="560" alt="Port Check: a Thunderbolt network adapter, a keyboard, a mouse and a monitor, each with its standard and link speed">
 </picture>
 
 ## What it reads
@@ -21,6 +21,7 @@ the update button asks GitHub for the newest release, and another button can fet
 | Thunderbolt 1 to 5, USB4 | the most both ends can do ("up to"); Windows has no documented way to read the live rate | controller and bridge chips, Windows 11's USB4 devices |
 | DisplayPort, also over USB-C | the live link with NVIDIA and Intel graphics; otherwise the least that carries the picture | NVAPI, Intel's control library, Windows |
 | HDMI | the live link where the monitor's status registers can be read (NVIDIA); otherwise worked out from the picture | SCDC, EDID, Windows |
+| Compression (DSC) | whether a DisplayPort or HDMI picture is compressed: read from the monitor with Intel graphics on DisplayPort, otherwise worked out from the picture and the link; not shown with AMD graphics | DPCD, NVAPI, SCDC |
 
 iPhones and iPads that trust the PC also show the current and voltage arriving over the cable, read every five seconds
 through Apple's own driver. If that is missing, a button in the phone's row downloads it from Apple (40 MB, checked against
