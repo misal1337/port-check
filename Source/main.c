@@ -45,6 +45,7 @@
 #define max(a, b) ((a) > (b) ? (a) : (b))
 #endif
 #include "model.c"
+#include "net.c"
 #include "usb.c"
 #include "tbt.c"
 #define APP_NAME L"Port Check"

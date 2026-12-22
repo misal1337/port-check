@@ -250,6 +250,17 @@ static BOOL genericName(const wchar_t* s) {
 
 static BOOL behindThunderbolt(DEVINST d);       // tbt.c
 
+// The network function of a USB device: the device itself, or one of its interfaces.
+static DEVINST netNode(DEVINST d) {
+    wchar_t cls[64];
+    if (!d) return 0;
+    if (devStr(d, &PK_Class, cls, 64) && !_wcsicmp(cls, L"Net")) return d;
+    DEVINST c;
+    if (CM_Get_Child(&c, d, 0) == CR_SUCCESS)
+        do { if (devStr(c, &PK_Class, cls, 64) && !_wcsicmp(cls, L"Net")) return c; } while (CM_Get_Sibling(&c, c, 0) == CR_SUCCESS);
+    return 0;
+}
+
 static void scanUsb(Scan* out) {
     static Hubs hs;                             // scans run one at a time
     findHubs(&hs);
@@ -426,6 +437,13 @@ static void scanUsb(Scan* out) {
                     BYTE q[10];                          // only High Speed devices running slower answer this one
                     if (getDesc(hub, port, 6, 0, 0, q, 10) >= 10 && q[1] == 6)
                         finding(it, H_WARN, L"This device can do 480 Mbps but is running at 12 Mbps. A damaged or very long cable, or an old USB 1 hub, does this.");
+                }
+                if (!c.isHub) {                          // Ethernet adapters; a phone sharing its connection stays a phone
+                    const NetChip* nc = netChip(vid, pid, dd[12] | dd[13] << 8);
+                    DEVINST nd = netNode(dev);
+                    BOOL wired = FALSE;
+                    double net = nd ? netGbps(nd, &wired) : 0;
+                    if (nc || (wired && it->glyph == 0xE839 && vid != 0x05AC)) netRows(it, nc, net, g);
                 }
                 for (int i = 0; i < caps.altModes; i++) {
                     const wchar_t* w = caps.alt[i].svid == 0xFF01 ? L"DisplayPort" : caps.alt[i].svid == 0x8087 ? L"Thunderbolt" : NULL;

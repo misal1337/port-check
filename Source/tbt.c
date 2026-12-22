@@ -54,29 +54,17 @@ static BOOL behindThunderbolt(DEVINST d) {
 }
 
 // What a function behind Thunderbolt runs at right now: its PCI Express link, and the network link of an
-// Ethernet adapter. Both are live; the PCIe link is the one inside the box, between its chips.
+// Ethernet adapter (net.c). Both are live; the PCIe link is the one inside the box, between its chips.
 static const DEVPROPKEY PK_LinkSpeed = { { 0x3ab22e31, 0x8264, 0x4b4e, { 0x9a, 0xf5, 0xa8, 0xd2, 0xd8, 0xe3, 0x3e, 0x62 } }, 9 };
 static const DEVPROPKEY PK_LinkWidth = { { 0x3ab22e31, 0x8264, 0x4b4e, { 0x9a, 0xf5, 0xa8, 0xd2, 0xd8, 0xe3, 0x3e, 0x62 } }, 10 };
 static double pcieGbps(int gen, int width) {        // after line coding
     static const double g[] = { 0, 2, 4, 7.877, 15.754, 31.508, 60.5 };
     return gen > 0 && gen < 7 ? g[gen] * width : 0;
 }
-static double netGbps(DEVINST d) {                  // 0 = not a network adapter; -1 = no cable or switched off
-    wchar_t guid[64] = L"";
-    HKEY k;
-    DWORD cb = sizeof guid;
-    if (CM_Open_DevNode_Key(d, KEY_READ, 0, RegDisposition_OpenExisting, &k, CM_REGISTRY_SOFTWARE) != CR_SUCCESS) return 0;
-    LONG r = RegGetValueW(k, NULL, L"NetCfgInstanceId", RRF_RT_REG_SZ, NULL, guid, &cb);
-    RegCloseKey(k);
-    GUID g;
-    MIB_IF_ROW2 row = { 0 };
-    if (r != ERROR_SUCCESS || FAILED(CLSIDFromString(guid, &g)) || ConvertInterfaceGuidToLuid(&g, &row.InterfaceLuid) != NO_ERROR || GetIfEntry2(&row) != NO_ERROR) return 0;
-    return row.MediaConnectState == MediaConnectStateConnected && row.ReceiveLinkSpeed != ~0ull ? row.ReceiveLinkSpeed / 1e9 : -1;
-}
 static void liveLinks(DEVINST d, const wchar_t* name, Item* it) {
     wchar_t t[48];
     int gen = devU32(d, &PK_LinkSpeed, 0), width = devU32(d, &PK_LinkWidth, 0);
-    double p = pcieGbps(gen, width), n = netGbps(d);
+    double p = pcieGbps(gen, width), n = netGbps(d, NULL);
     if (n > 0) {
         gbpsText(n, t, 48);
         kv(it, L"Network link", L"%ls", t);

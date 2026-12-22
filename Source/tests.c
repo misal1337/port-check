@@ -45,14 +45,29 @@ int wmain(void) {
     int gens = 0, n = sizeof g_tb / sizeof *g_tb;
     for (int i = 0; i < n; i++) { gens |= 1 << g_tb[i].gen; for (int k = i + 1; k < n; k++) OK(g_tb[i].id != g_tb[k].id); }
     OK(gens == 0x3E);
-    // GitHub's answers (this build is 1.0)
+    // GitHub's answers (this build is 1.1)
     #define REL(tag, dig) "{\"url\":\"x\",\"tag_name\":\"" tag "\",\"assets\":[{\"url\":\"https://api.github.com/repos/misal1337/port-check/releases/assets/7\",\"name\":\"Port.Check.exe\",\"digest\":" dig ",\"browser_download_url\":\"y\"}]}"
     #define SHA "\"sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\""
     OK(readRelease("", 404) == UPD_NONE && readRelease(NULL, 0) == UPD_FAILED && readRelease("{}", 200) == UPD_FAILED);
-    OK(readRelease(REL("v1.0", SHA), 200) == UPD_CURRENT && readRelease(REL("v0.9", SHA), 200) == UPD_CURRENT);
-    OK(readRelease(REL("v1.1", SHA), 200) == UPD_AVAILABLE && !wcscmp(g_updUrl, UPD_API L"/releases/assets/7") && strlen(g_updSha) == 64);
+    OK(readRelease(REL("v1.1", SHA), 200) == UPD_CURRENT && readRelease(REL("v1.0", SHA), 200) == UPD_CURRENT);
+    OK(readRelease(REL("v1.2", SHA), 200) == UPD_AVAILABLE && !wcscmp(g_updUrl, UPD_API L"/releases/assets/7") && strlen(g_updSha) == 64);
     OK(readRelease(REL("v1.10", SHA), 200) == UPD_AVAILABLE && readRelease(REL("v2.0", SHA), 200) == UPD_AVAILABLE);
-    OK(readRelease(REL("v1.1", "null"), 200) == UPD_FAILED);   // no fingerprint: not installed
+    OK(readRelease(REL("v1.2", "null"), 200) == UPD_FAILED);   // no fingerprint: not installed
+    // USB Ethernet adapters: no ID twice; names, links and what is said about them
+    n = sizeof g_netChip / sizeof *g_netChip;
+    for (int i = 0; i < n; i++) for (int k = i + 1; k < n; k++) OK(g_netChip[i].vid != g_netChip[k].vid || g_netChip[i].pid != g_netChip[k].pid);
+    OK(netChip(0x0b95, 0x1790, 0x100) && !netChip(0x0b95, 0x1790, 0x200) && !netChip(0x0bda, 0x0420, 0));
+    static const struct { int vid, pid; double net, usb; int health; const wchar_t *name, *sub; } nt[] = {
+        { 0x0bda, 0x815a, 10, 20, H_OK, L"Realtek RTL8159 10G Ethernet", L"Network at 10 Gbps · USB" }, { 0x0bda, 0x815a, -1, 20, H_OK, L"Realtek RTL8159 10G Ethernet", L"No network link · USB" },
+        { 0x0bda, 0x815a, 10, 5, H_NOTE, L"Realtek RTL8159 10G Ethernet", L"Network at 10 Gbps · USB" }, { 0x0bda, 0x8153, .1, 5, H_NOTE, L"Realtek RTL8153 Gigabit Ethernet", L"Network at 100 Mbps · USB" },
+        { 0x0bda, 0x8152, .1, .48, H_OK, L"Realtek RTL8152 100M Ethernet", L"Network at 100 Mbps · USB" }, { 0x0bda, 0x8157, 2.5, 5, H_OK, L"Realtek RTL8157 5G Ethernet", L"Network at 2.5 Gbps · USB" },
+        { 0x050d, 0x0128, 1, 5, H_OK, L"LAN", L"Network at 1 Gbps · USB" }, { 0x0bda, 0x8156, 0, 5, H_OK, L"Realtek RTL8156 2.5G Ethernet", L"USB" }, { 1, 2, .1, 5, H_OK, L"LAN", L"Network at 100 Mbps · USB" },
+    };
+    for (int i = 0; i < (int)(sizeof nt / sizeof *nt); i++) {
+        Item m = { 0 }; wcscpy(m.name, L"LAN"); wcscpy(m.sub, L"USB");
+        netRows(&m, netChip(nt[i].vid, nt[i].pid, 0x100), nt[i].net, nt[i].usb);
+        OK(m.health == nt[i].health && !wcscmp(m.name, nt[i].name) && !wcscmp(m.sub, nt[i].sub));
+    }
     // model names
     OK(!wcscmp(modelName(L"iPhone10,3"), L"iPhone X") && !modelName(L"iPhone99,9")[0]);
     // makers of phone parts: battery serial, what the battery says, screen serial -> maker, maker

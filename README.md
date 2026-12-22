@@ -1,4 +1,4 @@
-# Port Check v1.0
+# Port Check v1.1
 
 Shows what is plugged into a Windows PC over USB, Thunderbolt, USB4, DisplayPort and HDMI: the standard and speed
 each link really runs at, what it could do, and whether the cable looks bad. One small exe, no installation, no
@@ -17,6 +17,7 @@ the update button asks GitHub for the newest release, and another button can fet
 | | Speed shown | Where from |
 |---|---|---|
 | USB 1.1 to USB 3.2 Gen 2x2 | the live link: lane speed and lane count | Windows' USB hub driver, the device's own descriptors |
+| USB Ethernet adapters | the live network link, 100 Mbps to 10 Gbps, beside the USB one; the chip inside | Windows, the USB ID |
 | Thunderbolt 1 to 5, USB4 | the most both ends can do ("up to"); Windows has no documented way to read the live rate | controller and bridge chips, Windows 11's USB4 devices |
 | DisplayPort, also over USB-C | the live link with NVIDIA and Intel graphics; otherwise the least that carries the picture | NVAPI, Intel's control library, Windows |
 | HDMI | the live link where the monitor's status registers can be read (NVIDIA); otherwise worked out from the picture | SCDC, EDID, Windows |
