@@ -1,0 +1,29 @@
+#include <windows.h>
+#include "version.h"
+
+1 ICON "app.ico"
+1 24 "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION VER_MAJOR,VER_MINOR,0,0
+PRODUCTVERSION VER_MAJOR,VER_MINOR,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Port Check"
+      VALUE "FileVersion", VER_STR
+      VALUE "ProductName", "Port Check"
+      VALUE "ProductVersion", VER_STR
+      VALUE "OriginalFilename", "Port Check.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+
